@@ -170,10 +170,14 @@
     .tr-seo-content h2, .tr-seo-content strong { color: var(--tindry-black) !important; }
     .tr-seo-content, .tr-seo-content p, .tr-seo-content li { color: var(--tindry-dark-gray) !important; }
     .tr-seo-content a { color: var(--tindry-black); text-decoration: underline; text-decoration-color: var(--tindry-gold); }
-    .tr-footer { background: var(--tindry-black); background-color: var(--tindry-black); color: var(--tindry-white); border-top-color: var(--tindry-dark-gray); }
-    .tr-footer a, .tr-footer-links a { color: var(--tindry-gold); }
-    .tr-footer a:hover, .tr-footer-links a:hover { color: var(--tindry-gold-light); }
-    .tr-footer a[href*="techbasedirectory.com"] { background: var(--tindry-dark-gray) !important; color: var(--tindry-gold) !important; border-color: var(--tindry-gold) !important; }
+    .tr-footer { position: relative; background: #FFFFFF; background-color: #FFFFFF; color: #000000; border-top: 2px solid #D4AF37; }
+    .tr-footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 12px; background-image: radial-gradient(#D4AF37 1px, transparent 1px); background-size: 18px 12px; background-position: center top; opacity: 0.22; pointer-events: none; }
+    .tr-footer::after { content: ""; position: absolute; top: -5px; left: 50%; width: 8px; height: 8px; background-color: #D4AF37; transform: translateX(-50%) rotate(45deg); outline: 4px solid #FFFFFF; pointer-events: none; }
+    .tr-footer p, .tr-footer div, .tr-footer strong { color: #000000; }
+    .tr-footer a, .tr-footer-links a { color: #000000; transition: color 0.2s ease; }
+    .tr-footer a:hover, .tr-footer-links a:hover { color: #D4AF37; }
+    .tr-footer a[href*="techbasedirectory.com"] { background: #FFFFFF !important; color: #000000 !important; border-color: #D4AF37 !important; transition: all 0.2s ease; }
+    .tr-footer a[href*="techbasedirectory.com"]:hover { background: #FFF9E6 !important; color: #D4AF37 !important; }
     #tindry-coffee-popup { background-color: var(--tindry-dark-gray) !important; color: var(--tindry-white) !important; border-color: var(--tindry-gold) !important; }
     #tindry-coffee-popup .tindry-kofi-btn { background-color: var(--tindry-gold) !important; color: var(--tindry-pure-black) !important; }
     #tindry-coffee-popup .tindry-kofi-btn:hover { background-color: var(--tindry-gold-light) !important; color: var(--tindry-pure-black) !important; }

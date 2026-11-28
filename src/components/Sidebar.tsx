@@ -72,9 +72,9 @@ export const Sidebar: React.FC<SidebarProps> = ({
   };
 
   const content = (
-    <div className="flex flex-col h-full bg-[#0F0F0F] text-white border-r border-[#1A1A1A] select-none">
+    <div className="flex flex-col h-full bg-white text-black select-none">
       {/* Brand header */}
-      <div className="px-5 py-4 sm:px-6 sm:py-5 flex items-center justify-between border-b border-[#1A1A1A]">
+      <div className="px-5 py-4 sm:px-6 sm:py-5 flex items-center justify-between">
         <a 
           href="/"
           onClick={(e) => { e.preventDefault(); onNavigate('home'); onClose(); }}
@@ -88,71 +88,71 @@ export const Sidebar: React.FC<SidebarProps> = ({
         {/* Tablet & Mobile close button (< 1024px) */}
         <button
           onClick={onClose}
-          className="lg:hidden min-h-[44px] min-w-[44px] inline-flex items-center justify-center -mr-2 text-[#D4AF37] hover:bg-[#1A1A1A] rounded-lg transition-colors"
+          className="lg:hidden min-h-[44px] min-w-[44px] inline-flex items-center justify-center -mr-2 text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6] rounded-lg transition-colors duration-200"
           aria-label="Close menu"
         >
-          <X className="w-5 h-5 text-[#D4AF37]" />
+          <X className="w-5 h-5" />
         </button>
       </div>
 
       {/* Navigation Links */}
-      <div className="flex-1 py-4 px-3 sm:px-4 space-y-5 overflow-y-auto">
+      <div className="flex-1 py-4 px-3 sm:px-4 space-y-5 overflow-y-auto" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
         <div className="space-y-1">
           <a
             href="/"
             onClick={(e) => { e.preventDefault(); handleItemClick('home'); }}
-            className={`w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-colors ${
+            className={`w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-all duration-200 border-l-2 ${
               currentView === 'home'
-                ? 'bg-black text-[#D4AF37]'
-                : 'text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]'
+                ? 'tindry-active-link text-[#C9A227] border-[#C9A227]'
+                : 'text-black border-transparent hover:text-[#D4AF37] hover:bg-[#FFF9E6]'
             }`}
           >
-            <Home className="w-4 h-4 flex-shrink-0 text-[#D4AF37]" />
+            <Home className="w-4 h-4 flex-shrink-0" />
             <span>Home</span>
           </a>
 
           <a
             href="/"
             onClick={(e) => { e.preventDefault(); handleItemClick('all-tools'); }}
-            className={`w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-colors ${
+            className={`w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-all duration-200 border-l-2 ${
               currentView === 'all-tools'
-                ? 'bg-black text-[#D4AF37]'
-                : 'text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]'
+                ? 'tindry-active-link text-[#C9A227] border-[#C9A227]'
+                : 'text-black border-transparent hover:text-[#D4AF37] hover:bg-[#FFF9E6]'
             }`}
           >
-            <Layers className="w-4 h-4 flex-shrink-0 text-[#D4AF37]" />
+            <Layers className="w-4 h-4 flex-shrink-0" />
             <span>All Tools</span>
           </a>
 
           <a
             href="/blog"
             onClick={(e) => { e.preventDefault(); handleItemClick('blog'); }}
-            className={`w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-colors ${
+            className={`w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-all duration-200 border-l-2 ${
               currentView.startsWith('blog')
-                ? 'bg-black text-[#D4AF37]'
-                : 'text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]'
+                ? 'tindry-active-link text-[#C9A227] border-[#C9A227]'
+                : 'text-black border-transparent hover:text-[#D4AF37] hover:bg-[#FFF9E6]'
             }`}
           >
-            <BookOpen className="w-4 h-4 flex-shrink-0 text-[#D4AF37]" />
+            <BookOpen className="w-4 h-4 flex-shrink-0" />
             <span>Blog</span>
           </a>
 
           <a
             href="/faq"
             onClick={(e) => { e.preventDefault(); handleItemClick('faq'); }}
-            className={`w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-colors ${
+            className={`w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-all duration-200 border-l-2 ${
               currentView === 'faq'
-                ? 'bg-black text-[#D4AF37]'
-                : 'text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]'
+                ? 'tindry-active-link text-[#C9A227] border-[#C9A227]'
+                : 'text-black border-transparent hover:text-[#D4AF37] hover:bg-[#FFF9E6]'
             }`}
           >
-            <HelpCircle className="w-4 h-4 flex-shrink-0 text-[#D4AF37]" />
+            <HelpCircle className="w-4 h-4 flex-shrink-0" />
             <span>FAQ</span>
           </a>
         </div>
 
-        <div className="border-t border-[#1A1A1A] pt-4 space-y-1">
-          <div className="px-3 pb-2 text-[10px] font-bold uppercase tracking-wider text-[#D4AF37]">
+        <div className="pt-4 space-y-1">
+          <div className="px-3 pb-2 text-[10px] font-bold uppercase tracking-wider text-[#C9A227]">
             File Tools
           </div>
 
@@ -165,22 +165,22 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 href={item.href || `/${item.id}`}
                 title={'description' in item ? item.description : undefined}
                 onClick={(e) => { e.preventDefault(); handleItemClick(item.id, item.href); }}
-                className={`w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-left ${
+                className={`w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 text-left border-l-2 ${
                   isActive
-                    ? 'bg-black text-[#D4AF37]'
-                    : 'text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]'
+                    ? 'tindry-active-link text-[#C9A227] border-[#C9A227]'
+                    : 'text-black border-transparent hover:text-[#D4AF37] hover:bg-[#FFF9E6]'
                 }`}
               >
-                <Icon className="w-4 h-4 flex-shrink-0 text-[#D4AF37]" />
+                <Icon className="w-4 h-4 flex-shrink-0" />
                 <span className="truncate">{item.label}</span>
               </a>
             );
           })}
 
           {/* PRIVATE PACK - BOTTOM OF SIDEBAR */}
-          <div style={{ margin: '24px 12px 12px 12px', padding: '16px', background: '#1A1A1A', border: '1px solid #D4AF37', borderRadius: '12px', textAlign: 'center' }}>
-            <div style={{ fontWeight: 900, fontSize: '13px', color: '#D4AF37', marginBottom: '4px' }}>✨ PRIVATE PACK</div>
-            <div style={{ fontSize: '11px', color: '#FFFFFF', marginBottom: '10px' }}>Premium Reference</div>
+          <div style={{ margin: '24px 12px 12px 12px', padding: '16px', background: '#FFF9E6', border: '1px solid #D4AF37', borderRadius: '12px', textAlign: 'center' }}>
+            <div style={{ fontWeight: 900, fontSize: '13px', color: '#C9A227', marginBottom: '4px' }}>✨ PRIVATE PACK</div>
+            <div style={{ fontSize: '11px', color: '#000000', marginBottom: '10px' }}>Premium Reference</div>
             <a href="https://tindry.gumroad.com/l/Private" className="min-h-[44px] flex items-center justify-center" style={{ background: '#D4AF37', color: '#000000', padding: '10px 14px', borderRadius: '8px', textDecoration: 'none', fontWeight: 900, fontSize: '13px' }}>
               👑 $5 - Get Now
             </a>
@@ -189,7 +189,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
       </div>
 
       {/* Minimal Footer */}
-      <div className="p-4 sm:p-5 border-t border-[#1A1A1A] text-[11px] text-[#F9F6EF]">
+      <div className="p-4 sm:p-5 text-[11px] text-black">
         <p>Private &middot; Client-Side</p>
       </div>
     </div>
@@ -209,7 +209,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             className="fixed inset-0 bg-black/70 backdrop-blur-xs transition-opacity"
             onClick={onClose}
           />
-          <div className="tindry-drawer-panel relative w-72 max-w-[85vw] h-full shadow-2xl bg-[#0F0F0F] z-10">
+          <div className="tindry-drawer-panel relative w-72 max-w-[85vw] h-full bg-white z-10">
             {content}
           </div>
         </div>

@@ -169,19 +169,35 @@ header.sticky a[href*="ko-fi.com"]:hover {
 
 .tindry-drawer-panel {
   animation: tindrySlideIn 0.2s ease-out;
+  background-color: var(--tindry-white) !important;
+  box-shadow: none !important;
 }
 
 aside > div,
 .fixed.inset-0.z-50 > div.relative,
 .fixed.inset-0.z-50 > div.relative > div {
-  background-color: var(--tindry-black) !important;
-  color: var(--tindry-white) !important;
-  border-color: var(--tindry-dark-gray) !important;
+  background-color: var(--tindry-white) !important;
+  color: var(--tindry-pure-black) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+aside .overflow-y-auto,
+.fixed.inset-0.z-50 .overflow-y-auto,
+.tindry-sidebar-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+aside .overflow-y-auto::-webkit-scrollbar,
+.fixed.inset-0.z-50 .overflow-y-auto::-webkit-scrollbar,
+.tindry-sidebar-scroll::-webkit-scrollbar {
+  display: none;
 }
 
 aside > div > div:first-child,
 .fixed.inset-0.z-50 > div.relative > div > div:first-child {
-  border-bottom-color: var(--tindry-dark-gray) !important;
+  border-bottom: none !important;
 }
 
 aside > div > div:first-child a span,
@@ -194,60 +210,81 @@ aside button[aria-label="Close menu"],
 aside button[aria-label="Close menu"] svg,
 .fixed.inset-0.z-50 button[aria-label="Close menu"],
 .fixed.inset-0.z-50 button[aria-label="Close menu"] svg {
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
+  transition: all 0.2s ease;
 }
 
 aside button[aria-label="Close menu"]:hover,
 .fixed.inset-0.z-50 button[aria-label="Close menu"]:hover {
-  background-color: var(--tindry-dark-gray) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
+  color: var(--tindry-gold) !important;
+}
+
+aside button[aria-label="Close menu"]:hover svg,
+.fixed.inset-0.z-50 button[aria-label="Close menu"]:hover svg {
+  color: var(--tindry-gold) !important;
 }
 
 aside div.border-t,
 .fixed.inset-0.z-50 div.border-t {
-  border-top-color: var(--tindry-dark-gray) !important;
+  border-top: none !important;
 }
 
 aside div.uppercase,
 .fixed.inset-0.z-50 div.uppercase {
-  color: var(--tindry-gold) !important;
+  color: #C9A227 !important;
 }
 
 aside a:not([href*="gumroad.com"]),
 .fixed.inset-0.z-50 a:not([href*="gumroad.com"]) {
-  color: var(--tindry-white) !important;
-  border-left: 3px solid transparent;
+  color: var(--tindry-pure-black) !important;
+  background-color: transparent !important;
+  border-left: 2px solid transparent !important;
   min-height: 44px;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 aside a:not([href*="gumroad.com"]) svg,
 .fixed.inset-0.z-50 a:not([href*="gumroad.com"]) svg {
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
+  transition: color 0.2s ease;
 }
 
 aside a:not([href*="gumroad.com"]):hover,
 .fixed.inset-0.z-50 a:not([href*="gumroad.com"]):hover {
-  background-color: var(--tindry-dark-gray) !important;
-  color: var(--tindry-gold-light) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
+  color: var(--tindry-gold) !important;
 }
 
+aside a:not([href*="gumroad.com"]):hover svg,
+.fixed.inset-0.z-50 a:not([href*="gumroad.com"]):hover svg {
+  color: var(--tindry-gold) !important;
+}
+
+aside a.tindry-active-link,
+aside a.tindry-active-link:hover,
 aside a.bg-black,
 aside a.bg-black:hover,
+.fixed.inset-0.z-50 a.tindry-active-link,
+.fixed.inset-0.z-50 a.tindry-active-link:hover,
 .fixed.inset-0.z-50 a.bg-black,
 .fixed.inset-0.z-50 a.bg-black:hover {
-  background-color: var(--tindry-pure-black) !important;
-  color: var(--tindry-gold) !important;
-  border-left: 3px solid var(--tindry-gold) !important;
+  background-color: transparent !important;
+  color: #C9A227 !important;
+  border-left: 2px solid #C9A227 !important;
 }
 
+aside a.tindry-active-link svg,
 aside a.bg-black svg,
+.fixed.inset-0.z-50 a.tindry-active-link svg,
 .fixed.inset-0.z-50 a.bg-black svg {
-  color: var(--tindry-gold) !important;
+  color: #C9A227 !important;
 }
 
 aside > div > div:last-child,
 .fixed.inset-0.z-50 > div.relative > div > div:last-child {
-  border-top-color: var(--tindry-dark-gray) !important;
-  color: var(--tindry-cream) !important;
+  border-top: none !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 /* PRIVATE PACK box */
@@ -257,8 +294,8 @@ aside div[style*="fffbe6"],
 .fixed.inset-0.z-50 div:has(> a[href*="gumroad.com"]),
 .fixed.inset-0.z-50 div[style*="ffef8a"],
 .fixed.inset-0.z-50 div[style*="fffbe6"] {
-  background: var(--tindry-dark-gray) !important;
-  background-color: var(--tindry-dark-gray) !important;
+  background: var(--tindry-light-gold-bg) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
   border: 1px solid var(--tindry-gold) !important;
   box-shadow: none !important;
 }
@@ -267,14 +304,14 @@ aside div:has(> a[href*="gumroad.com"]) > div:first-child,
 aside div[style*="fffbe6"] > div:first-child,
 .fixed.inset-0.z-50 div:has(> a[href*="gumroad.com"]) > div:first-child,
 .fixed.inset-0.z-50 div[style*="fffbe6"] > div:first-child {
-  color: var(--tindry-gold) !important;
+  color: #C9A227 !important;
 }
 
 aside div:has(> a[href*="gumroad.com"]) > div:nth-child(2),
 aside div[style*="fffbe6"] > div:nth-child(2),
 .fixed.inset-0.z-50 div:has(> a[href*="gumroad.com"]) > div:nth-child(2),
 .fixed.inset-0.z-50 div[style*="fffbe6"] > div:nth-child(2) {
-  color: var(--tindry-white) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 aside a[href*="gumroad.com"],
@@ -761,57 +798,102 @@ aside a[href*="gumroad.com"]:hover,
 }
 
 /* --------------------------------------------------------------------------
-   5. FOOTER -> PURE BLACK #000000, #FFFFFF text, #D4AF37 links/accents
+   5. FOOTER -> PURE WHITE #FFFFFF, 2px #D4AF37 border + gold ornament, #000000 text, #D4AF37 hover
    -------------------------------------------------------------------------- */
 footer.mt-auto {
-  background-color: var(--tindry-pure-black) !important;
-  color: var(--tindry-white) !important;
-  border-top-color: var(--tindry-dark-gray) !important;
+  position: relative;
+  background-color: var(--tindry-white) !important;
+  color: var(--tindry-pure-black) !important;
+  border-top: 2px solid var(--tindry-gold) !important;
+}
+
+footer.mt-auto::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 12px;
+  background-image: radial-gradient(#D4AF37 1px, transparent 1px);
+  background-size: 18px 12px;
+  background-position: center top;
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+footer.mt-auto::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  background-color: var(--tindry-gold);
+  transform: translateX(-50%) rotate(45deg);
+  outline: 4px solid var(--tindry-white);
+  pointer-events: none;
 }
 
 footer.mt-auto span.font-bold {
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
-footer.mt-auto p {
-  color: var(--tindry-cream) !important;
+footer.mt-auto p,
+footer.mt-auto div {
+  color: var(--tindry-pure-black) !important;
 }
 
 footer.mt-auto nav a {
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
+  transition: color 0.2s ease;
 }
 
 footer.mt-auto nav a:hover {
-  color: var(--tindry-gold-light) !important;
+  color: var(--tindry-gold) !important;
 }
 
 footer.mt-auto div.w-px {
-  background-color: var(--tindry-dark-gray) !important;
+  background-color: rgba(212, 175, 55, 0.45) !important;
 }
 
 footer.mt-auto a[href*="x.com"],
 footer.mt-auto a[href*="t.me"] {
-  background-color: var(--tindry-dark-gray) !important;
+  background-color: transparent !important;
   border-color: var(--tindry-gold) !important;
-  color: var(--tindry-white) !important;
+  color: var(--tindry-pure-black) !important;
+  transition: all 0.2s ease;
+}
+
+footer.mt-auto a[href*="x.com"] svg,
+footer.mt-auto a[href*="t.me"] svg {
+  color: var(--tindry-gold) !important;
+  fill: var(--tindry-gold) !important;
+  transition: color 0.2s ease, fill 0.2s ease;
 }
 
 footer.mt-auto a[href*="x.com"]:hover,
 footer.mt-auto a[href*="t.me"]:hover {
-  background-color: var(--tindry-gold) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
   border-color: var(--tindry-gold) !important;
-  color: var(--tindry-pure-black) !important;
+  color: var(--tindry-gold) !important;
+}
+
+footer.mt-auto a[href*="x.com"]:hover svg,
+footer.mt-auto a[href*="t.me"]:hover svg {
+  color: var(--tindry-gold) !important;
+  fill: var(--tindry-gold) !important;
 }
 
 footer.mt-auto a[href*="techbasedirectory.com"] {
-  background: var(--tindry-dark-gray) !important;
-  color: var(--tindry-gold) !important;
+  background: var(--tindry-white) !important;
+  color: var(--tindry-pure-black) !important;
   border: 1px solid var(--tindry-gold) !important;
+  transition: all 0.2s ease;
 }
 
 footer.mt-auto a[href*="techbasedirectory.com"]:hover {
-  background: var(--tindry-gold) !important;
-  color: var(--tindry-pure-black) !important;
+  background: var(--tindry-light-gold-bg) !important;
+  color: var(--tindry-gold) !important;
 }
 
 /* --------------------------------------------------------------------------

@@ -39,103 +39,103 @@
       <div class="flex min-h-screen bg-white text-black font-sans antialiased selection:bg-black selection:text-white">
         <!-- Desktop Sidebar (1024px+) -->
         <aside class="hidden lg:block w-60 h-screen sticky top-0 flex-shrink-0 z-30">
-          <div class="flex flex-col h-full bg-[#0F0F0F] text-white border-r border-[#1A1A1A] select-none">
+          <div class="flex flex-col h-full bg-white text-black select-none">
             <!-- Brand header -->
-            <div class="px-5 py-4 sm:px-6 sm:py-5 flex items-center justify-between border-b border-[#1A1A1A]">
+            <div class="px-5 py-4 sm:px-6 sm:py-5 flex items-center justify-between">
               <a href="/" class="cursor-pointer inline-flex items-center gap-1.5 min-h-[44px]">
                 <span class="font-bold text-base sm:text-lg tracking-tight text-[#D4AF37]">Tindry</span>
               </a>
             </div>
 
             <!-- Navigation Links -->
-            <div class="flex-1 py-4 px-3 sm:px-4 space-y-5 overflow-y-auto">
+            <div class="flex-1 py-4 px-3 sm:px-4 space-y-5 overflow-y-auto" style="scrollbar-width: none; -ms-overflow-style: none;">
               <div class="space-y-1">
-                <a href="/" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-colors bg-black text-[#D4AF37]">
+                <a href="/" class="tindry-active-link w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-all duration-200 border-l-2 border-[#C9A227] text-[#C9A227]">
                   <span>Home</span>
                 </a>
-                <a href="/" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span>All Tools</span>
                 </a>
-                <a href="/blog" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/blog" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span>Blog</span>
                 </a>
-                <a href="/faq" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/faq" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-semibold tracking-wide transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span>FAQ</span>
                 </a>
               </div>
 
-              <div class="border-t border-[#1A1A1A] pt-4 space-y-1">
-                <div class="px-3 pb-2 text-[10px] font-bold uppercase tracking-wider text-[#D4AF37]">
+              <div class="pt-4 space-y-1">
+                <div class="px-3 pb-2 text-[10px] font-bold uppercase tracking-wider text-[#C9A227]">
                   File Tools
                 </div>
-                <a href="/mp4-to-mp3" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/mp4-to-mp3" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">MP4 to MP3</span>
                 </a>
-                <a href="/webm-to-mp4" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/webm-to-mp4" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">WebM to MP4</span>
                 </a>
-                <a href="/merge-pdf" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/merge-pdf" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">Merge PDF</span>
                 </a>
-                <a href="/jpg-to-pdf" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/jpg-to-pdf" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">JPG to PDF</span>
                 </a>
-                <a href="/pdf-to-jpg" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/pdf-to-jpg" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">PDF to JPG</span>
                 </a>
-                <a href="/compress-image" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/compress-image" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">Compress Image</span>
                 </a>
-                <a href="/background-remover.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/background-remover.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">Background Remover</span>
                 </a>
-                <a href="/heic-to-jpg.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/heic-to-jpg.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">HEIC to JPG Converter</span>
                 </a>
-                <a href="/image-upscaler.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/image-upscaler.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">Image Upscaler 4x HD</span>
                 </a>
-                <a href="/png-to-jpg.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/png-to-jpg.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">PNG to JPG Converter</span>
                 </a>
-                <a href="/webp-to-jpg.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/webp-to-jpg.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">WEBP to JPG Converter</span>
                 </a>
-                <a href="/image-resizer.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/image-resizer.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">Image Resizer for Social Media</span>
                 </a>
-                <a href="/qr-generator.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/qr-generator.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">QR Code Generator</span>
                 </a>
-                <a href="/color-palette.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/color-palette.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">Color Palette Extractor</span>
                 </a>
-                <a href="/word-counter.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/word-counter.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">Word Counter &amp; Case Converter</span>
                 </a>
-                <a href="/pdf-to-word.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/pdf-to-word.html" class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">PDF to Word - Private</span>
                 </a>
-                <a href="/split-pdf.html" title="Extract pages from your PDF." class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/split-pdf.html" title="Extract pages from your PDF." class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">Split PDF</span>
                 </a>
-                <a href="/compress-pdf.html" title="Reduce PDF size without losing quality." class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/compress-pdf.html" title="Reduce PDF size without losing quality." class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">Compress PDF</span>
                 </a>
-                <a href="/free-invoice-maker.html" title="Create professional PDF invoices offline." class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/free-invoice-maker.html" title="Create professional PDF invoices offline." class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">Free Invoice Maker</span>
                 </a>
-                <a href="/business-card-maker.html" title="Create your professional business card in 1 second." class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/business-card-maker.html" title="Create your professional business card in 1 second." class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">Business Card Maker</span>
                 </a>
-                <a href="/cv-builder.html" title="Create a professional CV with 6 templates & Smart QR." class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-colors text-white hover:text-[#E8C468] hover:bg-[#1A1A1A]">
+                <a href="/cv-builder.html" title="Create a professional CV with 6 templates & Smart QR." class="w-full min-h-[44px] flex items-center gap-3 px-3 py-2.5 rounded-lg text-xs font-medium transition-all duration-200 border-l-2 border-transparent text-black hover:text-[#D4AF37] hover:bg-[#FFF9E6]">
                   <span class="truncate">CV Builder</span>
                 </a>
 
                 <!-- PRIVATE PACK - BOTTOM OF SIDEBAR -->
-                <div style="margin: 24px 12px 12px 12px; padding: 16px; background: #1A1A1A; border: 1px solid #D4AF37; border-radius: 12px; text-align: center;">
-                  <div style="font-weight: 900; font-size: 13px; color: #D4AF37; margin-bottom: 4px;">✨ PRIVATE PACK</div>
-                  <div style="font-size: 11px; color: #FFFFFF; margin-bottom: 10px;">Premium Reference</div>
+                <div style="margin: 24px 12px 12px 12px; padding: 16px; background: #FFF9E6; border: 1px solid #D4AF37; border-radius: 12px; text-align: center;">
+                  <div style="font-weight: 900; font-size: 13px; color: #C9A227; margin-bottom: 4px;">✨ PRIVATE PACK</div>
+                  <div style="font-size: 11px; color: #000000; margin-bottom: 10px;">Premium Reference</div>
                   <a href="https://tindry.gumroad.com/l/Private" class="min-h-[44px] flex items-center justify-center" style="background: #D4AF37; color: #000000; padding: 10px 14px; border-radius: 8px; text-decoration: none; font-weight: 900; font-size: 13px;">
                     👑 $5 - Get Now
                   </a>
@@ -144,7 +144,7 @@
             </div>
 
             <!-- Minimal Footer -->
-            <div class="p-4 sm:p-5 border-t border-[#1A1A1A] text-[11px] text-[#F9F6EF]">
+            <div class="p-4 sm:p-5 text-[11px] text-black">
               <p>Private &middot; Client-Side</p>
             </div>
           </div>
@@ -319,36 +319,36 @@
             </div>
           </main>
 
-          <footer class="mt-auto border-t border-neutral-200 py-8 px-6 text-xs text-neutral-500 bg-white">
+          <footer class="mt-auto border-t-2 border-[#D4AF37] py-8 px-6 text-xs text-black bg-white">
             <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
               <div class="text-center sm:text-left">
                 <span class="font-bold text-black text-sm">Tindry</span>
-                <p class="text-[11px] text-neutral-400 mt-0.5">
+                <p class="text-[11px] text-black mt-0.5">
                   Simple file tools that just work &middot; Zero uploads &middot; Complete privacy
                 </p>
               </div>
               <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
-                <nav class="flex flex-wrap items-center justify-center gap-4 text-xs font-medium text-neutral-600">
-                  <a href="/" class="hover:text-black">Tools</a>
-                  <a href="/blog" class="hover:text-black">Blog</a>
-                  <a href="/faq" class="hover:text-black">FAQ</a>
-                  <a href="/contact" class="hover:text-black">Contact</a>
-                  <a href="/privacy" class="hover:text-black">Privacy Policy</a>
-                  <a href="/terms" class="hover:text-black">Terms of Service</a>
+                <nav class="flex flex-wrap items-center justify-center gap-4 text-xs font-medium text-black">
+                  <a href="/" class="hover:text-[#D4AF37] transition-colors duration-200">Tools</a>
+                  <a href="/blog" class="hover:text-[#D4AF37] transition-colors duration-200">Blog</a>
+                  <a href="/faq" class="hover:text-[#D4AF37] transition-colors duration-200">FAQ</a>
+                  <a href="/contact" class="hover:text-[#D4AF37] transition-colors duration-200">Contact</a>
+                  <a href="/privacy" class="hover:text-[#D4AF37] transition-colors duration-200">Privacy Policy</a>
+                  <a href="/terms" class="hover:text-[#D4AF37] transition-colors duration-200">Terms of Service</a>
                 </nav>
-                <div class="hidden sm:block h-3.5 w-px bg-neutral-200"></div>
+                <div class="hidden sm:block h-3.5 w-px bg-[#D4AF37]/40"></div>
                 <div class="flex items-center gap-2">
-                  <a href="https://x.com/TindryOfficial" target="_blank" rel="noopener noreferrer" class="py-1 px-2.5 rounded border border-neutral-200 hover:border-black text-black text-xs font-medium">Follow @TindryOfficial</a>
-                  <a href="https://t.me/TindryCommunity" target="_blank" rel="noopener noreferrer" class="py-1 px-2.5 rounded border border-neutral-200 hover:border-black text-black text-xs font-medium">Join Community</a>
+                  <a href="https://x.com/TindryOfficial" target="_blank" rel="noopener noreferrer" class="py-1 px-2.5 rounded border border-[#D4AF37] bg-white hover:bg-[#FFF9E6] text-black hover:text-[#D4AF37] transition-colors duration-200 text-xs font-medium">Follow @TindryOfficial</a>
+                  <a href="https://t.me/TindryCommunity" target="_blank" rel="noopener noreferrer" class="py-1 px-2.5 rounded border border-[#D4AF37] bg-white hover:bg-[#FFF9E6] text-black hover:text-[#D4AF37] transition-colors duration-200 text-xs font-medium">Join Community</a>
                 </div>
               </div>
             </div>
             <div style="display:flex;justify-content:center;margin:24px 0;">
-              <a href="https://techbasedirectory.com/product/tindry?utm_source=featured_embed" target="_blank" rel="noopener noreferrer" style="background:#000;color:#fff;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:700;font-family:sans-serif;border:1px solid #333;">
+              <a href="https://techbasedirectory.com/product/tindry?utm_source=featured_embed" target="_blank" rel="noopener noreferrer" style="background:#FFFFFF;color:#000000;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:700;font-family:sans-serif;border:1px solid #D4AF37;">
                 ⭐ Featured on TechBaseDirectory — Tindry
               </a>
             </div>
-            <div style="text-align: center; padding: 15px; font-size: 13px; color: #888;">
+            <div style="text-align: center; padding: 15px; font-size: 13px; color: #000000;">
               &copy; 2020 - <span id="tindry-copyright-year"></span> Tindry. All rights reserved.
             </div>
             <script>
