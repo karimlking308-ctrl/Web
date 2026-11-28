@@ -25,14 +25,14 @@ export const ToolSearch: React.FC<ToolSearchProps> = ({ value, onChange, onSubmi
           }
         }}
         placeholder="Search tools"
-        className="tindry-search-input w-full min-h-[52px] pl-12 pr-12 py-3.5 bg-white border border-[#D4AF37] rounded-xl text-sm sm:text-base placeholder:text-[#0F0F0F]/50 text-[#0F0F0F] focus:outline-none focus:border-[#D4AF37] transition-colors"
+        className="tindry-search-input w-full min-h-[52px] pl-12 pr-12 py-3.5 bg-[#FFFDF8] border border-[#D4AF37] rounded-xl text-sm sm:text-base placeholder:text-black text-black focus:outline-none focus:border-[#D4AF37] transition-colors"
       />
       {value && (
         <button
           type="button"
           onClick={() => onChange('')}
           aria-label="Clear search"
-          className="absolute inset-y-0 right-0 min-w-[44px] min-h-[44px] px-3 flex items-center justify-center text-[#0F0F0F] hover:text-[#D4AF37]"
+          className="absolute inset-y-0 right-0 min-w-[44px] min-h-[44px] px-3 flex items-center justify-center text-black hover:text-[#D4AF37]"
         >
           <X className="w-4 h-4" />
         </button>

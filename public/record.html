@@ -8,6 +8,9 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
     /* Isolated Tindry Record Styles — Strictly White, Black, and Light Gray */
@@ -498,84 +501,393 @@
       }
     }
   
-    /* === Tindry Black + Gold Theme === */
+    /* === Tindry Unified Luxury Theme (#FFFDF8 + #000000 + #D4AF37 + Playfair Display) === */
     :root {
       color-scheme: light;
-      --tindry-black: #0F0F0F;
+      --tindry-black: #000000;
       --tindry-pure-black: #000000;
-      --tindry-dark-gray: #1A1A1A;
+      --tindry-dark-gray: #000000;
       --tindry-gold: #D4AF37;
+      --tindry-gold-dark: #C9A227;
       --tindry-gold-light: #E8C468;
-      --tindry-white: #FFFFFF;
-      --tindry-cream: #F9F6EF;
+      --tindry-white: #FFFDF8;
+      --tindry-cream: #FFFDF8;
       --tindry-light-gold-bg: #FFF9E6;
     }
-    body { background-color: var(--tindry-white); color: var(--tindry-black); }
-    ::selection { background-color: var(--tindry-gold); color: var(--tindry-pure-black); }
-    *:focus-visible { outline: 2px solid var(--tindry-gold); outline-offset: 2px; }
-    .tr-header { background: var(--tindry-black); background-color: var(--tindry-black); color: var(--tindry-white); border-bottom-color: var(--tindry-dark-gray); }
-    .tr-brand { color: var(--tindry-gold); }
-    .tr-brand-logo { background: var(--tindry-gold); background-color: var(--tindry-gold); color: var(--tindry-pure-black); }
-    .tr-nav-links { color: var(--tindry-white); }
-    .tr-nav-links a { color: var(--tindry-white); }
-    .tr-nav-links a:hover { color: var(--tindry-gold); }
-    .tr-badge { color: var(--tindry-cream); border-color: var(--tindry-gold); }
-    .tr-back-link { color: var(--tindry-white); }
-    .tr-back-link:hover { color: var(--tindry-gold); border-color: var(--tindry-gold); background-color: var(--tindry-dark-gray); }
-    .tr-support-btn { background: var(--tindry-dark-gray); background-color: var(--tindry-dark-gray); color: var(--tindry-gold); border-color: var(--tindry-gold); }
-    .tr-support-btn:hover { background: var(--tindry-gold); background-color: var(--tindry-gold); color: var(--tindry-pure-black); border-color: var(--tindry-gold); }
-    .tr-title { color: var(--tindry-black); }
-    .tr-desc, .tr-subtitle { color: var(--tindry-dark-gray); }
-    .tr-card { background: var(--tindry-white); background-color: var(--tindry-white); border-color: var(--tindry-gold); }
-    .tr-dropzone { background: var(--tindry-light-gold-bg); background-color: var(--tindry-light-gold-bg); border-color: var(--tindry-gold); }
-    .tr-dropzone:hover, .tr-dropzone.dragover { background: var(--tindry-cream); background-color: var(--tindry-cream); border-color: var(--tindry-gold-light); }
-    .tr-dropzone-icon { background: var(--tindry-dark-gray); border-color: var(--tindry-gold); color: var(--tindry-gold); }
-    .tr-dropzone-icon svg { stroke: var(--tindry-gold); color: var(--tindry-gold); }
-    .tr-dropzone-text { color: var(--tindry-black); }
-    .tr-dropzone-sub { color: var(--tindry-dark-gray); }
-    .tr-privacy-badge { background: var(--tindry-cream); color: var(--tindry-black); border-color: var(--tindry-gold); }
-    .tr-btn-primary { background: var(--tindry-gold); background-color: var(--tindry-gold); color: var(--tindry-pure-black); border-color: var(--tindry-gold); }
-    .tr-btn-primary:hover, .tr-btn-primary:hover:not(:disabled) { background: var(--tindry-gold-light); background-color: var(--tindry-gold-light); color: var(--tindry-pure-black); border-color: var(--tindry-gold-light); }
-    .tr-btn-secondary { background: var(--tindry-white); background-color: var(--tindry-white); color: var(--tindry-black); border-color: var(--tindry-black); }
-    .tr-btn-secondary:hover, .tr-btn-secondary:hover:not(:disabled) { background: var(--tindry-cream); background-color: var(--tindry-cream); color: var(--tindry-black); border-color: var(--tindry-gold); }
-    .tr-btn-danger { background-color: var(--tindry-black); color: var(--tindry-gold); border-color: var(--tindry-gold); }
-    .tr-btn-danger:hover:not(:disabled) { background-color: var(--tindry-dark-gray); color: var(--tindry-gold-light); border-color: var(--tindry-gold-light); }
-    .tr-btn-tag { background: var(--tindry-cream); color: var(--tindry-black); border-color: var(--tindry-gold); }
-    .tr-btn-tag:hover { background: var(--tindry-gold); color: var(--tindry-pure-black); border-color: var(--tindry-gold); }
-    .tr-preset-btn, .tr-scale-btn { background: var(--tindry-white); color: var(--tindry-black); border-color: var(--tindry-gold); }
-    .tr-preset-btn:hover, .tr-scale-btn:hover { background: var(--tindry-cream); border-color: var(--tindry-gold); }
-    .tr-preset-btn.active, .tr-scale-btn.active { background: var(--tindry-pure-black); color: var(--tindry-gold); border-color: var(--tindry-gold); }
-    input[type="range"], input[type="checkbox"] { accent-color: var(--tindry-gold) !important; }
-    .tr-textarea, .tr-text-input, .tr-custom-inputs input[type="number"] { border-color: var(--tindry-dark-gray); color: var(--tindry-black); background-color: var(--tindry-white); }
-    .tr-textarea:focus, .tr-text-input:focus, .tr-custom-inputs input[type="number"]:focus { border-color: var(--tindry-gold); }
-    .tr-stat-box, .tr-preview-box, .tr-preview-wrap, .tr-preview-panel, .tr-meta-banner, .tr-result-bar, .tr-info-card { background: var(--tindry-cream); background-color: var(--tindry-cream); border-color: var(--tindry-gold); }
-    .tr-preview-box > div[style*="background"] { background: var(--tindry-cream) !important; }
-    .tr-stat-num, .tr-stat-label, .tr-preview-label, .tr-result-title, .tr-result-meta, .tr-info-card-title, .tr-info-card-desc, .tr-status, .tr-status-text, .tr-placeholder-title, .tr-placeholder-desc, .tr-option-text, .tr-option-hint, .tr-input-label, .tr-range-group, .tr-trust-item strong, .tr-trust-item p { color: var(--tindry-black); }
-    .tr-placeholder-icon { background-color: var(--tindry-dark-gray); border-color: var(--tindry-gold); color: var(--tindry-gold); }
-    .tr-alert { background-color: var(--tindry-light-gold-bg); border-color: var(--tindry-gold); color: var(--tindry-black); }
-    .tr-rec-pill, .tr-stats-pill { background-color: var(--tindry-black); color: var(--tindry-gold); border: 1px solid var(--tindry-gold); }
-    .tr-progress-bar-bg { background-color: var(--tindry-cream); }
-    .tr-progress-bar-fill { background-color: var(--tindry-gold) !important; }
-    .tr-swatch-card { background-color: var(--tindry-white); border-color: var(--tindry-gold); }
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      background-color: #FFFDF8 !important;
+      color: #000000 !important;
+      font-family: 'Playfair Display', Georgia, "Times New Roman", serif !important;
+      opacity: 1;
+    }
+    body, header, main, footer, h1, h2, h3, h4, p, a, span, div, button, input, select, textarea, label, ol, ul, li, strong, code {
+      font-family: 'Playfair Display', Georgia, "Times New Roman", serif !important;
+    }
+    ::selection { background-color: var(--tindry-gold); color: #000000; }
+    *:focus-visible { outline: 2px solid var(--tindry-gold) !important; outline-offset: 2px; }
+
+    /* Full-width unified Header (#FFFDF8 + #000000 + 1px #D4AF37 bottom border) */
+    .tr-header {
+      width: 100%;
+      background: #FFFDF8 !important;
+      background-color: #FFFDF8 !important;
+      color: #000000 !important;
+      border-bottom: 1px solid #D4AF37 !important;
+    }
+    .tr-header-inner {
+      max-width: 100% !important;
+      width: 100%;
+      padding: 0 16px !important;
+      height: 64px !important;
+      gap: 10px;
+    }
+    @media (min-width: 640px) {
+      .tr-header-inner {
+        padding: 0 32px !important;
+        height: 80px !important;
+      }
+    }
+    .tindry-logo-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+    .tindry-metallic-logo {
+      font-family: 'Playfair Display', Georgia, "Times New Roman", serif !important;
+      font-weight: 800;
+      font-size: 24px;
+      line-height: 1;
+      letter-spacing: 0.04em;
+      color: #000000 !important;
+    }
+    @media (min-width: 640px) {
+      .tindry-metallic-logo { font-size: 28px; }
+    }
+    .tindry-logo-crown {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+    .tr-nav-links {
+      color: #000000 !important;
+      font-weight: 600 !important;
+      gap: 14px;
+    }
+    .tr-nav-links a {
+      color: #000000 !important;
+      font-weight: 600 !important;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.2s ease;
+    }
+    .tr-nav-links a:hover { color: #D4AF37 !important; }
+    .tr-badge {
+      color: #000000 !important;
+      border-color: #D4AF37 !important;
+      opacity: 1 !important;
+      font-weight: 600;
+    }
+    @media (max-width: 900px) {
+      .tr-header .tr-badge { display: none !important; }
+    }
+    @media (max-width: 480px) {
+      .tr-nav-links { gap: 10px; font-size: 12px; }
+      .tr-support-btn { padding: 6px 9px !important; font-size: 11px !important; }
+    }
+    .tr-back-link {
+      color: #000000 !important;
+      font-weight: 600 !important;
+      border-color: rgba(212, 175, 55, 0.45) !important;
+      background-color: #FFFDF8 !important;
+      min-height: 40px;
+    }
+    .tr-back-link:hover {
+      color: #D4AF37 !important;
+      border-color: #D4AF37 !important;
+      background-color: #FFF9E6 !important;
+    }
+    .tr-support-btn {
+      background: #FFF9E6 !important;
+      background-color: #FFF9E6 !important;
+      color: #000000 !important;
+      border: 1px solid #D4AF37 !important;
+      min-height: 40px;
+      white-space: nowrap;
+      font-weight: 600 !important;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .tr-support-btn:hover {
+      background: #D4AF37 !important;
+      background-color: #D4AF37 !important;
+      color: #000000 !important;
+      border-color: #D4AF37 !important;
+    }
+
+    /* Main Content: Unified #FFFDF8 & solid #000000 text */
+    .tr-main {
+      background-color: #FFFDF8 !important;
+      color: #000000 !important;
+    }
+    .tr-main a[style*="color"],
+    .tr-main span[style*="color"],
+    .tr-main div[style*="color"],
+    .tr-main p[style*="color"] {
+      color: #000000 !important;
+      opacity: 1 !important;
+    }
+    .tr-main a[href="/"]:hover {
+      color: #D4AF37 !important;
+    }
+    .tr-title, .tr-desc, .tr-subtitle {
+      color: #000000 !important;
+      opacity: 1 !important;
+    }
+    .tr-card {
+      background: #FFFDF8 !important;
+      background-color: #FFFDF8 !important;
+      border-color: #D4AF37 !important;
+      color: #000000 !important;
+    }
+    .tr-dropzone {
+      background: #FFF9E6 !important;
+      background-color: #FFF9E6 !important;
+      border: 2px dashed #D4AF37 !important;
+    }
+    .tr-dropzone:hover, .tr-dropzone.dragover {
+      background: #FFFDF8 !important;
+      background-color: #FFFDF8 !important;
+      border-color: #C9A227 !important;
+    }
+    .tr-dropzone-icon, .tr-placeholder-icon {
+      background: #FFFDF8 !important;
+      background-color: #FFFDF8 !important;
+      border: 1px solid #D4AF37 !important;
+      color: #C9A227 !important;
+    }
+    .tr-dropzone-icon svg, .tr-placeholder-icon svg {
+      stroke: #C9A227 !important;
+      color: #C9A227 !important;
+    }
+    .tr-dropzone-text, .tr-dropzone-sub {
+      color: #000000 !important;
+      opacity: 1 !important;
+    }
+    .tr-privacy-badge {
+      background: #FFFDF8 !important;
+      color: #000000 !important;
+      border: 1px solid #D4AF37 !important;
+    }
+
+    /* Buttons: zero dark backgrounds */
+    .tr-btn-primary {
+      background: #D4AF37 !important;
+      background-color: #D4AF37 !important;
+      color: #000000 !important;
+      border: 1px solid #D4AF37 !important;
+      font-weight: 700 !important;
+    }
+    .tr-btn-primary:hover, .tr-btn-primary:hover:not(:disabled) {
+      background: #E8C468 !important;
+      background-color: #E8C468 !important;
+      color: #000000 !important;
+      border-color: #E8C468 !important;
+    }
+    .tr-btn-secondary {
+      background: #FFFDF8 !important;
+      background-color: #FFFDF8 !important;
+      color: #000000 !important;
+      border: 1px solid #D4AF37 !important;
+      font-weight: 600 !important;
+    }
+    .tr-btn-secondary:hover, .tr-btn-secondary:hover:not(:disabled) {
+      background: #FFF9E6 !important;
+      background-color: #FFF9E6 !important;
+      color: #000000 !important;
+      border-color: #C9A227 !important;
+    }
+    .tr-btn-danger {
+      background: #FFF9E6 !important;
+      background-color: #FFF9E6 !important;
+      color: #000000 !important;
+      border: 1px solid #D4AF37 !important;
+      font-weight: 700 !important;
+    }
+    .tr-btn-danger:hover:not(:disabled) {
+      background: #D4AF37 !important;
+      background-color: #D4AF37 !important;
+      color: #000000 !important;
+      border-color: #C9A227 !important;
+    }
+    .tr-btn-tag {
+      background: #FFF9E6 !important;
+      background-color: #FFF9E6 !important;
+      color: #000000 !important;
+      border: 1px solid #D4AF37 !important;
+      font-weight: 600 !important;
+    }
+    .tr-btn-tag:hover {
+      background: #D4AF37 !important;
+      background-color: #D4AF37 !important;
+      color: #000000 !important;
+      border-color: #D4AF37 !important;
+    }
+    .tr-preset-btn, .tr-scale-btn {
+      background: #FFFDF8 !important;
+      color: #000000 !important;
+      border: 1px solid rgba(212, 175, 55, 0.55) !important;
+    }
+    .tr-preset-btn:hover, .tr-scale-btn:hover {
+      background: #FFF9E6 !important;
+      border-color: #D4AF37 !important;
+    }
+    .tr-preset-btn.active, .tr-scale-btn.active {
+      background: #FFF9E6 !important;
+      color: #000000 !important;
+      border: 2px solid #D4AF37 !important;
+    }
+    .tr-preset-btn strong, .tr-preset-btn span {
+      color: #000000 !important;
+      opacity: 1 !important;
+    }
+
+    input[type="range"], input[type="checkbox"] { accent-color: #D4AF37 !important; }
+    .tr-textarea, .tr-text-input, .tr-custom-inputs input[type="number"], select, input[type="number"], input[type="text"] {
+      border-color: rgba(212, 175, 55, 0.75) !important;
+      color: #000000 !important;
+      background-color: #FFFDF8 !important;
+    }
+    .tr-textarea:focus, .tr-text-input:focus, .tr-custom-inputs input[type="number"]:focus, select:focus {
+      border-color: #D4AF37 !important;
+    }
+
+    .tr-stat-box, .tr-preview-box, .tr-preview-wrap, .tr-preview-panel, .tr-meta-banner, .tr-result-bar, .tr-info-card {
+      background: #FFFDF8 !important;
+      background-color: #FFFDF8 !important;
+      border-color: #D4AF37 !important;
+      color: #000000 !important;
+    }
+    .tr-controls {
+      background: #FFFDF8 !important;
+      background-color: #FFFDF8 !important;
+    }
+    .tr-preview-box > div[style*="background"]:not(.tr-checkerboard) {
+      background: #FFF9E6 !important;
+    }
+    .tr-card > div[style*="background"],
+    #processArea > div[style*="background"] {
+      background: #FFF9E6 !important;
+      border-color: #D4AF37 !important;
+    }
+    .tr-stat-num, .tr-stat-label, .tr-preview-label, .tr-result-title, .tr-result-meta, .tr-info-card-title, .tr-info-card-desc, .tr-status, .tr-status-text, .tr-placeholder-title, .tr-placeholder-desc, .tr-option-text, .tr-option-hint, .tr-input-label, .tr-range-group, .tr-trust-item strong, .tr-trust-item p {
+      color: #000000 !important;
+      opacity: 1 !important;
+    }
+    .tr-alert {
+      background-color: #FFF9E6 !important;
+      border-color: #D4AF37 !important;
+      color: #000000 !important;
+    }
+    .tr-rec-pill, .tr-stats-pill {
+      background-color: #FFFDF8 !important;
+      color: #000000 !important;
+      border: 1px solid #D4AF37 !important;
+    }
+    .tr-progress-bar-bg { background-color: #FFF9E6 !important; }
+    .tr-progress-bar-fill { background-color: #D4AF37 !important; }
+    .tr-swatch-card { background-color: #FFFDF8 !important; border-color: #D4AF37 !important; }
     .tr-swatch-card:hover { box-shadow: 0 4px 12px rgba(212, 175, 55, 0.25); }
-    .tr-swatch-info { color: var(--tindry-black); }
-    .tr-copy-hint { color: var(--tindry-dark-gray); }
-    .tr-toast { background-color: var(--tindry-dark-gray); color: var(--tindry-gold); border: 1px solid var(--tindry-gold); }
-    .tr-trust-row, .tr-info-grid, .tr-options-row, .tr-options-grid, .tr-controls { border-color: var(--tindry-gold); }
-    .tr-seo-content h2, .tr-seo-content strong { color: var(--tindry-black) !important; }
-    .tr-seo-content, .tr-seo-content p, .tr-seo-content li { color: var(--tindry-dark-gray) !important; }
-    .tr-seo-content a { color: var(--tindry-black); text-decoration: underline; text-decoration-color: var(--tindry-gold); }
-    .tr-footer { position: relative; background: #FFFFFF; background-color: #FFFFFF; color: #000000; border-top: 2px solid #D4AF37; }
-    .tr-footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 12px; background-image: radial-gradient(#D4AF37 1px, transparent 1px); background-size: 18px 12px; background-position: center top; opacity: 0.22; pointer-events: none; }
-    .tr-footer::after { content: ""; position: absolute; top: -5px; left: 50%; width: 8px; height: 8px; background-color: #D4AF37; transform: translateX(-50%) rotate(45deg); outline: 4px solid #FFFFFF; pointer-events: none; }
-    .tr-footer p, .tr-footer div, .tr-footer strong { color: #000000; }
-    .tr-footer a, .tr-footer-links a { color: #000000; transition: color 0.2s ease; }
-    .tr-footer a:hover, .tr-footer-links a:hover { color: #D4AF37; }
-    .tr-footer a[href*="techbasedirectory.com"] { background: #FFFFFF !important; color: #000000 !important; border-color: #D4AF37 !important; transition: all 0.2s ease; }
-    .tr-footer a[href*="techbasedirectory.com"]:hover { background: #FFF9E6 !important; color: #D4AF37 !important; }
-    #tindry-coffee-popup { background-color: var(--tindry-dark-gray) !important; color: var(--tindry-white) !important; border-color: var(--tindry-gold) !important; }
-    #tindry-coffee-popup .tindry-kofi-btn { background-color: var(--tindry-gold) !important; color: var(--tindry-pure-black) !important; }
-    #tindry-coffee-popup .tindry-kofi-btn:hover { background-color: var(--tindry-gold-light) !important; color: var(--tindry-pure-black) !important; }
+    .tr-swatch-info, .tr-copy-hint { color: #000000 !important; opacity: 1 !important; }
+    .tr-toast {
+      background-color: #FFF9E6 !important;
+      color: #000000 !important;
+      border: 1px solid #D4AF37 !important;
+    }
+    .tr-trust-row, .tr-info-grid, .tr-options-row, .tr-options-grid, .tr-controls {
+      border-color: #D4AF37 !important;
+    }
+    .tr-seo-content, .tr-seo-content h2, .tr-seo-content strong, .tr-seo-content p, .tr-seo-content li {
+      color: #000000 !important;
+      opacity: 1 !important;
+    }
+    .tr-seo-content a {
+      color: #000000 !important;
+      text-decoration: underline;
+      text-decoration-color: #D4AF37;
+    }
+
+    /* Footer: Unified #FFFDF8 + 2px #D4AF37 top border + gold ornament */
+    .tr-footer {
+      position: relative;
+      background: #FFFDF8 !important;
+      background-color: #FFFDF8 !important;
+      color: #000000 !important;
+      border-top: 2px solid #D4AF37 !important;
+      opacity: 1 !important;
+    }
+    .tr-footer::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 12px;
+      background-image: radial-gradient(#D4AF37 1px, transparent 1px);
+      background-size: 18px 12px;
+      background-position: center top;
+      opacity: 0.22;
+      pointer-events: none;
+    }
+    .tr-footer::after {
+      content: "";
+      position: absolute;
+      top: -5px;
+      left: 50%;
+      width: 8px;
+      height: 8px;
+      background-color: #D4AF37;
+      transform: translateX(-50%) rotate(45deg);
+      outline: 4px solid #FFFDF8;
+      pointer-events: none;
+    }
+    .tr-footer p, .tr-footer div, .tr-footer strong, .tr-footer span {
+      color: #000000 !important;
+      opacity: 1 !important;
+    }
+    .tr-footer a, .tr-footer-links a {
+      color: #000000 !important;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+    .tr-footer a:hover, .tr-footer-links a:hover { color: #D4AF37 !important; }
+    .tr-footer a[href*="techbasedirectory.com"] {
+      background: #FFFDF8 !important;
+      color: #000000 !important;
+      border: 1px solid #D4AF37 !important;
+      transition: all 0.2s ease;
+    }
+    .tr-footer a[href*="techbasedirectory.com"]:hover {
+      background: #FFF9E6 !important;
+      color: #D4AF37 !important;
+    }
+    #tindry-coffee-popup {
+      background-color: #FFFDF8 !important;
+      color: #000000 !important;
+      border: 1px solid #D4AF37 !important;
+      font-family: 'Playfair Display', Georgia, "Times New Roman", serif !important;
+    }
+    #tindry-coffee-popup button { color: #000000 !important; }
+    #tindry-coffee-popup .tindry-kofi-btn {
+      background-color: #D4AF37 !important;
+      color: #000000 !important;
+    }
+    #tindry-coffee-popup .tindry-kofi-btn:hover {
+      background-color: #E8C468 !important;
+      color: #000000 !important;
+    }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2471096045634582" crossorigin="anonymous"></script>
   </head>
@@ -584,10 +896,22 @@
   <!-- Header -->
   <header class="tr-header">
     <div class="tr-header-inner">
-      <div class="tr-brand">
-        <div class="tr-brand-logo">T</div>
-        <span>Tindry Record</span>
-        <span class="tr-badge">Private</span>
+      <div class="tr-brand" style="display:flex;align-items:center;gap:10px;min-width:0;">
+        <a href="/" class="tindry-logo-link">
+          <span class="tindry-metallic-logo">Tindry</span>
+          <svg viewBox="0 0 24 24" class="tindry-logo-crown" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="tindryCrownGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#E8C468"/>
+                <stop offset="50%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#C9A227"/>
+              </linearGradient>
+            </defs>
+            <path d="M2.5 8.5L7.5 12.2L12 4.8L16.5 12.2L21.5 8.5L19.5 16.5H4.5L2.5 8.5Z" fill="url(#tindryCrownGold)"/>
+            <rect x="4.5" y="18" width="15" height="2.2" rx="1" fill="url(#tindryCrownGold)"/>
+          </svg>
+        </a>
+        <span class="tr-badge">Record &middot; Private</span>
       </div>
       <a href="/" class="tr-back-link" title="Return to Tindry File Tools">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">

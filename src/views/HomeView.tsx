@@ -339,7 +339,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onSelectTool }) => {
             {searchQuery.trim() !== '' && (
               <div className="tindry-search-results">
                 {filteredSearchTools.length === 0 ? (
-                  <div className="px-5 py-3.5 text-xs text-[#0F0F0F]">
+                  <div className="px-5 py-3.5 text-xs text-black font-medium">
                     No tools matching &quot;{searchQuery}&quot;.
                   </div>
                 ) : (
@@ -387,8 +387,8 @@ export const HomeView: React.FC<HomeViewProps> = ({ onSelectTool }) => {
         </div>
       </section>
 
-      {/* 2. POPULAR TOOLS SECTION (PURE WHITE #FFFFFF) */}
-      <section id="popular-tools" className="tindry-luxury-popular w-full bg-white">
+      {/* 2. POPULAR TOOLS SECTION (UNIFIED #FFFDF8) */}
+      <section id="popular-tools" className="tindry-luxury-popular w-full bg-[#FFFDF8]">
         <div className="tindry-luxury-container">
           <div className="tindry-section-header">
             <h2 className="tindry-section-heading">Popular Tools</h2>
@@ -429,12 +429,12 @@ export const HomeView: React.FC<HomeViewProps> = ({ onSelectTool }) => {
                     </div>
                     <div className="flex items-center gap-2">
                       {card.badge && (
-                        <span className="px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase rounded-full bg-black text-[#D4AF37] border border-[#D4AF37]">
+                        <span className="px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase rounded-full bg-[#FFF9E6] text-[#C9A227] border border-[#D4AF37]">
                           {card.badge}
                         </span>
                       )}
                       <ArrowRight
-                        className="w-4 h-4 text-[#D4AF37] opacity-70 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all"
+                        className="w-4 h-4 text-[#D4AF37] group-hover:translate-x-0.5 transition-all"
                         strokeWidth={1.5}
                       />
                     </div>
@@ -448,7 +448,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onSelectTool }) => {
         </div>
       </section>
 
-      {/* 3. WHY TINDRY SECTION (IVORY #F9F6EF WITH GOLD DIAMOND DIVIDER) */}
+      {/* 3. WHY TINDRY SECTION (UNIFIED #FFFDF8 WITH GOLD DIAMOND DIVIDER) */}
       <section className="tindry-luxury-why w-full">
         <div className="tindry-luxury-container">
           <div className="tindry-gold-divider" aria-hidden="true">

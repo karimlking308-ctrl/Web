@@ -1,16 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @layer base {
   :root {
     color-scheme: light;
-    --tindry-black: #0F0F0F;
+    --tindry-bg: #FFFDF8;
+    --tindry-black: #000000;
     --tindry-pure-black: #000000;
-    --tindry-dark-gray: #1A1A1A;
     --tindry-gold: #D4AF37;
+    --tindry-gold-dark: #C9A227;
     --tindry-gold-light: #E8C468;
-    --tindry-white: #FFFFFF;
-    --tindry-cream: #F9F6EF;
+    --tindry-white: #FFFDF8;
+    --tindry-cream: #FFFDF8;
     --tindry-light-gold-bg: #FFF9E6;
   }
 
@@ -18,9 +19,17 @@
   body {
     max-width: 100%;
     overflow-x: hidden;
-    background-color: var(--tindry-white);
-    color: var(--tindry-black);
-    font-family: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--tindry-bg);
+    color: var(--tindry-pure-black);
+    font-family: 'Playfair Display', Georgia, "Times New Roman", serif;
+    opacity: 1;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: 'Playfair Display', Georgia, "Times New Roman", serif;
   }
 
   ::selection {
@@ -35,15 +44,62 @@
 }
 
 /* ==========================================================================
-   TINDRY ULTRA-LUXURY BLACK + METALLIC GOLD THEME
+   TINDRY UNIFIED LUXURY DESIGN SYSTEM (#FFFDF8 + #000000 + #D4AF37 + Playfair Display)
    ========================================================================== */
 
+body,
+.font-sans,
+.font-mono,
+header,
+aside,
+main,
+footer,
+h1,
+h2,
+h3,
+h4,
+p,
+a,
+span,
+button,
+input,
+label,
+select,
+textarea,
+li,
+td,
+th {
+  font-family: 'Playfair Display', Georgia, "Times New Roman", serif !important;
+}
+
+#root > div,
 #root > div.flex.min-h-screen,
 div.flex-1.flex.flex-col.min-w-0 {
-  background-color: var(--tindry-white) !important;
-  color: var(--tindry-black) !important;
+  background-color: var(--tindry-bg) !important;
+  color: var(--tindry-pure-black) !important;
   max-width: 100%;
   overflow-x: hidden;
+}
+
+/* Eliminate all gray / faint text classes in UI */
+header [class*="text-neutral-"],
+header [class*="text-gray-"],
+header [class*="text-slate-"],
+header [class*="text-zinc-"],
+aside [class*="text-neutral-"],
+aside [class*="text-gray-"],
+aside [class*="text-slate-"],
+aside [class*="text-zinc-"],
+main [class*="text-neutral-"],
+main [class*="text-gray-"],
+main [class*="text-slate-"],
+main [class*="text-zinc-"],
+footer [class*="text-neutral-"],
+footer [class*="text-gray-"],
+footer [class*="text-slate-"],
+footer [class*="text-zinc-"] {
+  color: var(--tindry-pure-black) !important;
+  opacity: 1 !important;
 }
 
 /* Allow full-bleed luxury background bands on homepage only without touching tool pages */
@@ -55,13 +111,13 @@ main:has(.tindry-home-luxury) {
 }
 
 /* --------------------------------------------------------------------------
-   1. METALLIC GOLD SERIF LOGO & PURE BLACK TOP HEADER (#000000)
+   1. HEADER -> UNIFIED #FFFDF8, FULL WIDTH, SOLID BLACK LOGO + GOLD CROWN, 1px #D4AF37 BORDER
    -------------------------------------------------------------------------- */
 header.sticky,
 header.tindry-site-header {
-  background-color: var(--tindry-pure-black) !important;
-  color: var(--tindry-white) !important;
-  border-bottom-color: var(--tindry-dark-gray) !important;
+  background-color: var(--tindry-bg) !important;
+  color: var(--tindry-pure-black) !important;
+  border-bottom: 1px solid var(--tindry-gold) !important;
   width: 100%;
 }
 
@@ -76,77 +132,81 @@ header.tindry-site-header {
 .tindry-metallic-logo {
   position: relative;
   display: inline-block;
-  font-family: 'Playfair Display', Georgia, "Times New Roman", serif;
-  font-size: 32px;
+  font-family: 'Playfair Display', Georgia, "Times New Roman", serif !important;
+  font-size: 30px;
   font-weight: 700;
   letter-spacing: -0.5px;
   line-height: 1.1;
-  background: linear-gradient(180deg, #F6E27A 0%, #D4AF37 45%, #AA8A2E 70%, #F9F6EF 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent !important;
-  -webkit-text-fill-color: transparent !important;
-  filter: drop-shadow(0 0 12px rgba(212, 175, 55, 0.35));
+  background: none !important;
+  color: var(--tindry-pure-black) !important;
+  -webkit-text-fill-color: var(--tindry-pure-black) !important;
+  filter: none !important;
 }
 
 .tindry-metallic-logo::before {
-  content: attr(data-text);
-  position: absolute;
-  inset: 0;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-  text-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
-  z-index: -1;
-  pointer-events: none;
+  display: none !important;
 }
 
 .tindry-logo-sparkle {
   color: var(--tindry-gold) !important;
-  filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.5));
 }
 
 header.sticky button,
 header.sticky button svg {
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 header.sticky button {
   min-height: 44px;
   min-width: 44px;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 header.sticky button:hover {
-  background-color: var(--tindry-dark-gray) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
+  color: var(--tindry-gold) !important;
 }
 
-header.sticky nav a {
-  color: var(--tindry-white) !important;
+header.sticky button:hover svg {
+  color: var(--tindry-gold) !important;
+}
+
+header.sticky nav a,
+header.sticky a:not([href*="ko-fi.com"]) {
+  color: var(--tindry-pure-black) !important;
+  font-weight: 600;
   min-height: 44px;
   display: inline-flex;
   align-items: center;
+  transition: color 0.2s ease;
 }
 
-header.sticky nav a:hover {
+header.sticky nav a:hover,
+header.sticky a:not([href*="ko-fi.com"]):hover {
   color: var(--tindry-gold) !important;
 }
 
-header.sticky h2 {
-  color: var(--tindry-white) !important;
+header.sticky h2,
+header.sticky span {
+  color: var(--tindry-pure-black) !important;
+  opacity: 1 !important;
 }
 
-header.sticky span.text-neutral-300 {
+header.sticky span.tindry-crumb-sep {
   color: var(--tindry-gold) !important;
-}
-
-header.sticky span.font-mono {
-  color: var(--tindry-cream) !important;
 }
 
 header.sticky a[href*="ko-fi.com"] {
-  background-color: var(--tindry-dark-gray) !important;
-  border-color: var(--tindry-gold) !important;
-  color: var(--tindry-gold) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
+  border: 1px solid var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
+  font-weight: 600;
   min-height: 44px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+header.sticky a[href*="ko-fi.com"] svg {
+  color: var(--tindry-gold) !important;
 }
 
 header.sticky a[href*="ko-fi.com"]:hover {
@@ -155,8 +215,12 @@ header.sticky a[href*="ko-fi.com"]:hover {
   color: var(--tindry-pure-black) !important;
 }
 
+header.sticky a[href*="ko-fi.com"]:hover svg {
+  color: var(--tindry-pure-black) !important;
+}
+
 /* --------------------------------------------------------------------------
-   2. SIDEBAR (Desktop 1024px+ visible, <1024px collapsible drawer)
+   2. SIDEBAR -> UNIFIED #FFFDF8, STARTS WITH HOME (NO LOGO), FONT-WEIGHT 600, NO SCROLLBAR/DIVIDER
    -------------------------------------------------------------------------- */
 @keyframes tindrySlideIn {
   from {
@@ -169,14 +233,15 @@ header.sticky a[href*="ko-fi.com"]:hover {
 
 .tindry-drawer-panel {
   animation: tindrySlideIn 0.2s ease-out;
-  background-color: var(--tindry-white) !important;
+  background-color: var(--tindry-bg) !important;
   box-shadow: none !important;
 }
 
+aside,
 aside > div,
 .fixed.inset-0.z-50 > div.relative,
 .fixed.inset-0.z-50 > div.relative > div {
-  background-color: var(--tindry-white) !important;
+  background-color: var(--tindry-bg) !important;
   color: var(--tindry-pure-black) !important;
   border: none !important;
   box-shadow: none !important;
@@ -193,17 +258,6 @@ aside .overflow-y-auto::-webkit-scrollbar,
 .fixed.inset-0.z-50 .overflow-y-auto::-webkit-scrollbar,
 .tindry-sidebar-scroll::-webkit-scrollbar {
   display: none;
-}
-
-aside > div > div:first-child,
-.fixed.inset-0.z-50 > div.relative > div > div:first-child {
-  border-bottom: none !important;
-}
-
-aside > div > div:first-child a span,
-.fixed.inset-0.z-50 > div.relative a span.font-bold {
-  font-family: 'Playfair Display', Georgia, serif;
-  color: var(--tindry-gold) !important;
 }
 
 aside button[aria-label="Close menu"],
@@ -232,16 +286,26 @@ aside div.border-t,
 
 aside div.uppercase,
 .fixed.inset-0.z-50 div.uppercase {
-  color: #C9A227 !important;
+  color: var(--tindry-gold-dark) !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
 }
 
 aside a:not([href*="gumroad.com"]),
 .fixed.inset-0.z-50 a:not([href*="gumroad.com"]) {
   color: var(--tindry-pure-black) !important;
+  font-weight: 600 !important;
+  opacity: 1 !important;
   background-color: transparent !important;
   border-left: 2px solid transparent !important;
   min-height: 44px;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+aside a:not([href*="gumroad.com"]) span,
+.fixed.inset-0.z-50 a:not([href*="gumroad.com"]) span {
+  font-weight: 600 !important;
+  opacity: 1 !important;
 }
 
 aside a:not([href*="gumroad.com"]) svg,
@@ -270,21 +334,23 @@ aside a.bg-black:hover,
 .fixed.inset-0.z-50 a.bg-black,
 .fixed.inset-0.z-50 a.bg-black:hover {
   background-color: transparent !important;
-  color: #C9A227 !important;
-  border-left: 2px solid #C9A227 !important;
+  color: var(--tindry-gold-dark) !important;
+  border-left: 2px solid var(--tindry-gold-dark) !important;
 }
 
 aside a.tindry-active-link svg,
 aside a.bg-black svg,
 .fixed.inset-0.z-50 a.tindry-active-link svg,
 .fixed.inset-0.z-50 a.bg-black svg {
-  color: #C9A227 !important;
+  color: var(--tindry-gold-dark) !important;
 }
 
 aside > div > div:last-child,
 .fixed.inset-0.z-50 > div.relative > div > div:last-child {
   border-top: none !important;
   color: var(--tindry-pure-black) !important;
+  font-weight: 600 !important;
+  opacity: 1 !important;
 }
 
 /* PRIVATE PACK box */
@@ -304,7 +370,7 @@ aside div:has(> a[href*="gumroad.com"]) > div:first-child,
 aside div[style*="fffbe6"] > div:first-child,
 .fixed.inset-0.z-50 div:has(> a[href*="gumroad.com"]) > div:first-child,
 .fixed.inset-0.z-50 div[style*="fffbe6"] > div:first-child {
-  color: #C9A227 !important;
+  color: var(--tindry-gold-dark) !important;
 }
 
 aside div:has(> a[href*="gumroad.com"]) > div:nth-child(2),
@@ -312,6 +378,7 @@ aside div[style*="fffbe6"] > div:nth-child(2),
 .fixed.inset-0.z-50 div:has(> a[href*="gumroad.com"]) > div:nth-child(2),
 .fixed.inset-0.z-50 div[style*="fffbe6"] > div:nth-child(2) {
   color: var(--tindry-pure-black) !important;
+  font-weight: 600 !important;
 }
 
 aside a[href*="gumroad.com"],
@@ -322,6 +389,7 @@ aside a[href*="gumroad.com"],
   border-left: none !important;
   box-shadow: none !important;
   min-height: 44px;
+  font-weight: 700 !important;
 }
 
 aside a[href*="gumroad.com"]:hover,
@@ -332,12 +400,12 @@ aside a[href*="gumroad.com"]:hover,
 }
 
 /* --------------------------------------------------------------------------
-   3. LUXURY HOMEPAGE SECTIONS, GRADIENT HERO, SEARCH, PILLS, CARDS & WHY
+   3. UNIFIED HOMEPAGE SECTIONS (#FFFDF8 + #000000 + #D4AF37)
    -------------------------------------------------------------------------- */
 .tindry-home-luxury {
   width: 100%;
-  background-color: var(--tindry-white);
-  color: var(--tindry-black);
+  background-color: var(--tindry-bg);
+  color: var(--tindry-pure-black);
 }
 
 .tindry-luxury-container {
@@ -348,12 +416,13 @@ aside a[href*="gumroad.com"]:hover,
   padding-right: 24px;
 }
 
-/* Hero Section: soft champagne glow + subtle 0.05 gold sparkle dots radial pattern */
+/* Hero Section: unified #FFFDF8 + subtle 0.05 gold sparkle dots */
 .tindry-luxury-hero {
   position: relative;
-  background: linear-gradient(180deg, #FFF8E1 0%, #FFFBF0 30%, #FFFFFF 100%);
-  padding-top: 80px;
-  padding-bottom: 80px;
+  background: var(--tindry-bg);
+  background-color: var(--tindry-bg);
+  padding-top: 72px;
+  padding-bottom: 64px;
 }
 
 .tindry-luxury-hero::before {
@@ -375,20 +444,20 @@ aside a[href*="gumroad.com"]:hover,
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -0.5px;
-  color: var(--tindry-black) !important;
+  color: var(--tindry-pure-black) !important;
   margin-bottom: 20px;
   text-wrap: balance;
 }
 
 .tindry-hero-line-dark {
   display: block;
-  color: var(--tindry-black);
+  color: var(--tindry-pure-black);
 }
 
 .tindry-hero-line-gold {
   display: block;
   margin-top: 4px;
-  background: linear-gradient(180deg, #F6E27A 0%, #D4AF37 45%, #AA8A2E 75%, #D4AF37 100%);
+  background: linear-gradient(180deg, #E8C468 0%, #D4AF37 50%, #C9A227 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent !important;
@@ -397,7 +466,9 @@ aside a[href*="gumroad.com"]:hover,
 
 .tindry-hero-subtitle {
   font-size: 17px;
-  color: #4A4A4A;
+  font-weight: 500;
+  color: var(--tindry-pure-black) !important;
+  opacity: 1 !important;
   max-width: 540px;
   margin: 0 auto 36px;
   line-height: 1.65;
@@ -414,11 +485,16 @@ aside a[href*="gumroad.com"]:hover,
 .tindry-search-input {
   width: 100%;
   min-height: 56px;
-  background-color: var(--tindry-white) !important;
-  color: var(--tindry-black) !important;
+  background-color: var(--tindry-bg) !important;
+  color: var(--tindry-pure-black) !important;
   border: 1px solid var(--tindry-gold) !important;
   border-radius: 999px !important;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04) !important;
+}
+
+.tindry-search-input::placeholder {
+  color: var(--tindry-pure-black) !important;
+  opacity: 0.65;
 }
 
 .tindry-search-input:focus {
@@ -431,10 +507,10 @@ aside a[href*="gumroad.com"]:hover,
   left: 0;
   right: 0;
   top: calc(100% + 8px);
-  background-color: var(--tindry-white);
+  background-color: var(--tindry-bg);
   border: 1px solid var(--tindry-gold);
   border-radius: 16px;
-  box-shadow: 0 16px 36px rgba(15, 15, 15, 0.12);
+  box-shadow: 0 16px 36px rgba(15, 15, 15, 0.1);
   max-height: 280px;
   overflow-y: auto;
   z-index: 30;
@@ -449,8 +525,8 @@ aside a[href*="gumroad.com"]:hover,
   padding: 10px 18px;
   font-size: 14px;
   font-weight: 600;
-  color: var(--tindry-black);
-  border-bottom: 1px solid var(--tindry-cream);
+  color: var(--tindry-pure-black);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25);
   transition: background-color 0.15s ease;
 }
 
@@ -464,9 +540,9 @@ aside a[href*="gumroad.com"]:hover,
 
 .tindry-search-result-badge {
   font-size: 10px;
-  font-family: monospace;
-  color: var(--tindry-black);
-  background-color: var(--tindry-cream);
+  font-weight: 700;
+  color: var(--tindry-pure-black);
+  background-color: var(--tindry-light-gold-bg);
   border: 1px solid var(--tindry-gold);
   border-radius: 999px;
   padding: 2px 8px;
@@ -481,22 +557,22 @@ aside a[href*="gumroad.com"]:hover,
   font-size: 15px;
   font-weight: 700;
   letter-spacing: 0.02em;
-  background: linear-gradient(180deg, #E8C468 0%, #D4AF37 52%, #AA8A2E 100%);
+  background: linear-gradient(180deg, #E8C468 0%, #D4AF37 52%, #C9A227 100%);
   color: var(--tindry-pure-black);
-  border: 1px solid #C59B27;
-  box-shadow: 0 10px 25px rgba(212, 175, 55, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  border: 1px solid #C9A227;
+  box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.45);
   cursor: pointer;
   transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
 }
 
 .tindry-start-btn:hover {
   background: linear-gradient(180deg, #F6E27A 0%, #E8C468 55%, #D4AF37 100%);
-  box-shadow: 0 12px 28px rgba(212, 175, 55, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  box-shadow: 0 12px 28px rgba(212, 175, 55, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.65);
   transform: translateY(-1px);
   color: var(--tindry-pure-black);
 }
 
-/* Trust Row: 4 small inline items, gold icons, NO big boxes */
+/* Trust Row: 4 small inline items, gold icons */
 .tindry-trust-row {
   margin-top: 36px;
   display: flex;
@@ -511,15 +587,16 @@ aside a[href*="gumroad.com"]:hover,
   align-items: center;
   gap: 8px;
   font-size: 13px;
-  font-weight: 500;
-  color: #3D3D3D;
+  font-weight: 600;
+  color: var(--tindry-pure-black) !important;
+  opacity: 1 !important;
 }
 
-/* Popular Tools Section (Pure White #FFFFFF) */
+/* Popular Tools Section (Unified #FFFDF8) */
 .tindry-luxury-popular {
-  background-color: var(--tindry-white);
-  padding-top: 80px;
-  padding-bottom: 80px;
+  background-color: var(--tindry-bg) !important;
+  padding-top: 64px;
+  padding-bottom: 64px;
 }
 
 .tindry-section-header {
@@ -537,10 +614,10 @@ aside a[href*="gumroad.com"]:hover,
   font-weight: 700;
   letter-spacing: -0.5px;
   line-height: 1.2;
-  color: var(--tindry-black) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
-/* Interactive Category Pills */
+/* Interactive Category Pills (NO black background) */
 .tindry-category-pills {
   display: flex;
   flex-wrap: wrap;
@@ -555,24 +632,26 @@ aside a[href*="gumroad.com"]:hover,
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: all 0.2s ease;
   white-space: nowrap;
 }
 
 .tindry-category-pill-active {
-  background-color: var(--tindry-pure-black);
-  color: var(--tindry-gold);
-  border: 1px solid var(--tindry-pure-black);
+  background-color: var(--tindry-gold);
+  color: var(--tindry-pure-black);
+  border: 1px solid var(--tindry-gold);
 }
 
 .tindry-category-pill-inactive {
-  background-color: var(--tindry-white);
-  color: var(--tindry-black);
-  border: 1px solid #E5E5E5;
+  background-color: var(--tindry-bg);
+  color: var(--tindry-pure-black);
+  border: 1px solid rgba(212, 175, 55, 0.45);
 }
 
 .tindry-category-pill-inactive:hover {
+  background-color: var(--tindry-light-gold-bg);
   border-color: var(--tindry-gold);
+  color: var(--tindry-gold-dark);
 }
 
 /* Popular Tools Cards Grid: Desktop 3 cols, Tablet 2 cols, Phone 1 col */
@@ -585,16 +664,17 @@ aside a[href*="gumroad.com"]:hover,
 .tindry-luxury-card {
   display: flex;
   flex-direction: column;
-  background-color: var(--tindry-white);
-  border: 1px solid rgba(212, 175, 55, 0.35);
+  background-color: var(--tindry-bg);
+  border: 1px solid rgba(212, 175, 55, 0.4);
   border-radius: 14px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
   padding: 20px;
   text-decoration: none;
-  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
 .tindry-luxury-card:hover {
+  background-color: var(--tindry-light-gold-bg);
   border-color: var(--tindry-gold);
   transform: translateY(-2px);
   box-shadow: 0 14px 34px rgba(212, 175, 55, 0.14);
@@ -611,8 +691,8 @@ aside a[href*="gumroad.com"]:hover,
   width: 40px;
   height: 40px;
   border-radius: 10px;
-  background-color: #FFFDF7;
-  border: 1px solid rgba(212, 175, 55, 0.35);
+  background-color: var(--tindry-light-gold-bg);
+  border: 1px solid rgba(212, 175, 55, 0.45);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -623,21 +703,31 @@ aside a[href*="gumroad.com"]:hover,
   font-size: 19px;
   font-weight: 700;
   letter-spacing: -0.3px;
-  color: var(--tindry-black) !important;
+  color: var(--tindry-pure-black) !important;
   margin-bottom: 6px;
 }
 
 .tindry-luxury-card-desc {
   font-size: 13px;
-  line-height: 1.5;
-  color: #666666;
+  line-height: 1.55;
+  color: var(--tindry-pure-black) !important;
+  opacity: 1 !important;
 }
 
-/* Why Tindry Section: Ivory #F9F6EF + Thin Gold Diamond Divider */
+/* Badges inside cards: gold pill, no black bg */
+.tindry-luxury-card span.bg-black,
+.tindry-luxury-card span[style*="background:#000"] {
+  background: var(--tindry-light-gold-bg) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
+  color: var(--tindry-gold-dark) !important;
+  border: 1px solid var(--tindry-gold) !important;
+}
+
+/* Why Tindry Section (Unified #FFFDF8 + Thin Gold Diamond Divider) */
 .tindry-luxury-why {
-  background-color: var(--tindry-cream);
-  padding-top: 80px;
-  padding-bottom: 80px;
+  background-color: var(--tindry-bg) !important;
+  padding-top: 56px;
+  padding-bottom: 72px;
 }
 
 .tindry-gold-divider {
@@ -647,7 +737,7 @@ aside a[href*="gumroad.com"]:hover,
   align-items: center;
   justify-content: center;
   gap: 8px;
-  opacity: 0.4;
+  opacity: 0.55;
 }
 
 .tindry-gold-divider-line {
@@ -687,8 +777,8 @@ aside a[href*="gumroad.com"]:hover,
   width: 48px;
   height: 48px;
   border-radius: 999px;
-  background-color: var(--tindry-white);
-  border: 1px solid rgba(212, 175, 55, 0.45);
+  background-color: var(--tindry-light-gold-bg);
+  border: 1px solid rgba(212, 175, 55, 0.55);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -701,14 +791,15 @@ aside a[href*="gumroad.com"]:hover,
   font-size: 20px;
   font-weight: 700;
   letter-spacing: -0.3px;
-  color: var(--tindry-black) !important;
+  color: var(--tindry-pure-black) !important;
   margin-bottom: 8px;
 }
 
 .tindry-why-desc {
   font-size: 14px;
   line-height: 1.6;
-  color: #555555;
+  color: var(--tindry-pure-black) !important;
+  opacity: 1 !important;
   max-width: 300px;
 }
 
@@ -753,8 +844,8 @@ aside a[href*="gumroad.com"]:hover,
   .tindry-luxury-hero,
   .tindry-luxury-popular,
   .tindry-luxury-why {
-    padding-top: 50px;
-    padding-bottom: 50px;
+    padding-top: 44px;
+    padding-bottom: 44px;
   }
 
   .tindry-hero-title {
@@ -798,11 +889,11 @@ aside a[href*="gumroad.com"]:hover,
 }
 
 /* --------------------------------------------------------------------------
-   5. FOOTER -> PURE WHITE #FFFFFF, 2px #D4AF37 border + gold ornament, #000000 text, #D4AF37 hover
+   5. FOOTER -> UNIFIED #FFFDF8, 2px #D4AF37 BORDER + GOLD ORNAMENT, #000000 TEXT, #D4AF37 HOVER
    -------------------------------------------------------------------------- */
 footer.mt-auto {
   position: relative;
-  background-color: var(--tindry-white) !important;
+  background-color: var(--tindry-bg) !important;
   color: var(--tindry-pure-black) !important;
   border-top: 2px solid var(--tindry-gold) !important;
 }
@@ -830,21 +921,20 @@ footer.mt-auto::after {
   height: 8px;
   background-color: var(--tindry-gold);
   transform: translateX(-50%) rotate(45deg);
-  outline: 4px solid var(--tindry-white);
+  outline: 4px solid var(--tindry-bg);
   pointer-events: none;
 }
 
-footer.mt-auto span.font-bold {
-  color: var(--tindry-pure-black) !important;
-}
-
+footer.mt-auto span.font-bold,
 footer.mt-auto p,
 footer.mt-auto div {
   color: var(--tindry-pure-black) !important;
+  opacity: 1 !important;
 }
 
 footer.mt-auto nav a {
   color: var(--tindry-pure-black) !important;
+  font-weight: 600;
   transition: color 0.2s ease;
 }
 
@@ -861,6 +951,7 @@ footer.mt-auto a[href*="t.me"] {
   background-color: transparent !important;
   border-color: var(--tindry-gold) !important;
   color: var(--tindry-pure-black) !important;
+  font-weight: 600;
   transition: all 0.2s ease;
 }
 
@@ -885,7 +976,7 @@ footer.mt-auto a[href*="t.me"]:hover svg {
 }
 
 footer.mt-auto a[href*="techbasedirectory.com"] {
-  background: var(--tindry-white) !important;
+  background: var(--tindry-bg) !important;
   color: var(--tindry-pure-black) !important;
   border: 1px solid var(--tindry-gold) !important;
   transition: all 0.2s ease;
@@ -897,64 +988,73 @@ footer.mt-auto a[href*="techbasedirectory.com"]:hover {
 }
 
 /* --------------------------------------------------------------------------
-   6. TOOL PAGES & SECONDARY SECTIONS (PRESERVED BLACK + GOLD STYLING)
+   6. TOOL PAGES & SECONDARY SECTIONS (UNIFIED #FFFDF8 + #000000 + GOLD, NO BLACK/GRAY BACKGROUNDS)
    -------------------------------------------------------------------------- */
 main {
-  background-color: var(--tindry-white) !important;
-  color: var(--tindry-black) !important;
+  background-color: var(--tindry-bg) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 main h1:not(.tindry-hero-title),
 main h2,
 main h3,
-main h4 {
-  color: var(--tindry-black) !important;
+main h4,
+main p,
+main li,
+main label {
+  color: var(--tindry-pure-black) !important;
+  opacity: 1 !important;
 }
 
 main input[type="text"]:not(.tindry-search-input),
 main input[type="email"],
 main textarea {
-  background-color: var(--tindry-white) !important;
-  color: var(--tindry-black) !important;
-  border-color: var(--tindry-dark-gray) !important;
+  background-color: var(--tindry-bg) !important;
+  color: var(--tindry-pure-black) !important;
+  border-color: var(--tindry-gold) !important;
 }
 
 main input[type="text"]:not(.tindry-search-input):focus,
 main input[type="email"]:focus,
 main textarea:focus {
-  border-color: var(--tindry-gold) !important;
+  border-color: var(--tindry-gold-dark) !important;
 }
 
 main input[type="range"] {
   accent-color: var(--tindry-gold) !important;
 }
 
-/* Blog listing cards */
+/* Cards & Blog listing cards */
+main .bg-white,
 main a.group {
-  background-color: var(--tindry-white) !important;
-  border-color: var(--tindry-dark-gray) !important;
+  background-color: var(--tindry-bg) !important;
+}
+
+main a.group {
+  border-color: rgba(212, 175, 55, 0.45) !important;
 }
 
 main a.group:hover {
   border-color: var(--tindry-gold) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
   box-shadow: 0 4px 14px rgba(212, 175, 55, 0.16);
 }
 
 main a.group > div:first-child > div:first-child > div.w-10.h-10,
 main a.group > div:first-child > div:first-child > div.w-9.h-9 {
-  background-color: var(--tindry-black) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
   border-color: var(--tindry-gold) !important;
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-gold-dark) !important;
 }
 
 main a.group > div:first-child > div:first-child > div.w-10.h-10 svg,
 main a.group > div:first-child > div:first-child > div.w-9.h-9 svg {
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-gold-dark) !important;
 }
 
 main a.group > div:last-child {
-  border-top-color: var(--tindry-cream) !important;
-  color: var(--tindry-black) !important;
+  border-top-color: rgba(212, 175, 55, 0.3) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 main a.group > div:last-child svg {
@@ -962,8 +1062,10 @@ main a.group > div:last-child svg {
 }
 
 main a.group div.bg-gradient-to-br {
-  background-image: linear-gradient(135deg, var(--tindry-black), var(--tindry-dark-gray)) !important;
-  border: 1px solid var(--tindry-gold);
+  background: var(--tindry-light-gold-bg) !important;
+  background-image: none !important;
+  border: 1px solid var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 /* Upload Dropzone -> #FFF9E6 bg, 2px dashed #D4AF37 border */
@@ -973,26 +1075,23 @@ main .border-dashed {
 }
 
 main .border-dashed:hover {
-  background-color: var(--tindry-cream) !important;
-  border-color: var(--tindry-gold-light) !important;
+  background-color: var(--tindry-bg) !important;
+  border-color: var(--tindry-gold-dark) !important;
 }
 
 main .border-dashed > div.w-12.h-12 {
-  background-color: var(--tindry-dark-gray) !important;
-  border-color: var(--tindry-gold) !important;
-  color: var(--tindry-gold) !important;
+  background-color: var(--tindry-bg) !important;
+  border: 1px solid var(--tindry-gold) !important;
+  color: var(--tindry-gold-dark) !important;
 }
 
 main .border-dashed > div.w-12.h-12 svg {
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-gold-dark) !important;
 }
 
-main .border-dashed h3 {
-  color: var(--tindry-black) !important;
-}
-
+main .border-dashed h3,
 main .border-dashed p {
-  color: var(--tindry-dark-gray) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 /* Primary tool buttons -> #D4AF37 bg, #000000 text, hover #E8C468 */
@@ -1002,6 +1101,7 @@ main .border-dashed button {
   background-color: var(--tindry-gold) !important;
   border-color: var(--tindry-gold) !important;
   color: var(--tindry-pure-black) !important;
+  font-weight: 700 !important;
 }
 
 main button.bg-black:not(.border-black):hover,
@@ -1017,32 +1117,33 @@ main a.bg-black svg {
   color: var(--tindry-pure-black) !important;
 }
 
-/* Option selector active state */
+/* Option selector active state (Gold + Black text, NO black background) */
 main button.border-black.bg-black {
-  background-color: var(--tindry-pure-black) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
   border-color: var(--tindry-gold) !important;
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 main button.border-black.bg-black div {
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 /* Secondary buttons */
 main button.border-neutral-300,
 main label.border-neutral-300 {
-  background-color: var(--tindry-white) !important;
-  border-color: var(--tindry-black) !important;
-  color: var(--tindry-black) !important;
+  background-color: var(--tindry-bg) !important;
+  border-color: var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
+  font-weight: 600 !important;
 }
 
 main button.border-neutral-300:hover,
 main label.border-neutral-300:hover {
-  background-color: var(--tindry-cream) !important;
-  border-color: var(--tindry-gold) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
+  border-color: var(--tindry-gold-dark) !important;
 }
 
-/* Secondary Sections (Cream #F9F6EF) & Dark Accent Boxes */
+/* Secondary Sections (Unified #FFFDF8 + gold border) */
 main section article.p-6.rounded-xl,
 main div.bg-neutral-50,
 main div.bg-neutral-50\/50,
@@ -1051,8 +1152,8 @@ main details[open],
 main div.p-6.rounded-xl.border.bg-neutral-50\/50,
 main div.p-4.rounded-xl.border.bg-neutral-50,
 main div.p-8.rounded-xl.border.bg-neutral-50 {
-  background-color: var(--tindry-cream) !important;
-  border-color: var(--tindry-gold) !important;
+  background-color: var(--tindry-bg) !important;
+  border-color: rgba(212, 175, 55, 0.45) !important;
 }
 
 main div.w-7.h-7.rounded.bg-black,
@@ -1060,18 +1161,18 @@ main div.w-6.h-6.rounded.bg-black,
 main div.w-10.h-10.rounded-full.bg-black,
 main div.w-12.h-12.rounded-full.bg-black,
 main span.bg-black.text-white.font-mono {
-  background-color: var(--tindry-black) !important;
-  color: var(--tindry-gold) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
+  color: var(--tindry-pure-black) !important;
   border: 1px solid var(--tindry-gold);
 }
 
 main div.w-7.h-7.rounded.bg-black svg,
 main div.w-6.h-6.rounded.bg-black svg {
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-gold-dark) !important;
 }
 
 main div.bg-neutral-100.rounded-full.h-1\.5 {
-  background-color: var(--tindry-cream) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
 }
 
 main div.bg-neutral-100.rounded-full.h-1\.5 > div.bg-black {
@@ -1079,27 +1180,24 @@ main div.bg-neutral-100.rounded-full.h-1\.5 > div.bg-black {
 }
 
 main div.w-8.h-8.rounded-full.border.border-black {
-  background-color: var(--tindry-black) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
   border-color: var(--tindry-gold) !important;
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 main div.w-8.h-8.rounded-full.border.border-black svg {
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-gold-dark) !important;
 }
 
 main div.bg-neutral-900 {
-  background-color: var(--tindry-dark-gray) !important;
+  background-color: var(--tindry-bg) !important;
   border: 1px solid var(--tindry-gold) !important;
-  color: var(--tindry-white) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
-main div.bg-neutral-900 h2 {
-  color: var(--tindry-gold) !important;
-}
-
+main div.bg-neutral-900 h2,
 main div.bg-neutral-900 p {
-  color: var(--tindry-white) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 main div.bg-neutral-900 a.bg-white {
@@ -1113,27 +1211,33 @@ main div.bg-neutral-900 a.bg-white:hover {
 
 main span.text-emerald-700 {
   background-color: var(--tindry-light-gold-bg) !important;
-  color: var(--tindry-black) !important;
+  color: var(--tindry-pure-black) !important;
   border-color: var(--tindry-gold) !important;
 }
 
 main table thead tr {
-  background-color: var(--tindry-black) !important;
+  background-color: var(--tindry-light-gold-bg) !important;
+  border-bottom: 1px solid var(--tindry-gold);
 }
 
 main table thead th {
-  color: var(--tindry-gold) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 main table tbody td.text-emerald-800 {
   background-color: var(--tindry-light-gold-bg) !important;
-  color: var(--tindry-black) !important;
+  color: var(--tindry-pure-black) !important;
 }
 
 #tindry-coffee-popup {
-  background-color: var(--tindry-dark-gray) !important;
-  color: var(--tindry-white) !important;
-  border-color: var(--tindry-gold) !important;
+  background-color: var(--tindry-bg) !important;
+  color: var(--tindry-pure-black) !important;
+  border: 1px solid var(--tindry-gold) !important;
+}
+
+#tindry-coffee-popup p,
+#tindry-coffee-popup button {
+  color: var(--tindry-pure-black) !important;
 }
 
 #tindry-coffee-popup .tindry-kofi-btn {
