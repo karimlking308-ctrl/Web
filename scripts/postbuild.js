@@ -51,6 +51,12 @@ const pageConfigs = {
     canonical: 'https://tindry.com/screen-record',
     noindex: false,
   },
+  'about': {
+    title: 'About Tindry - Built in Fes, Morocco',
+    description: 'Tindry was built by Abdo from Fes, Morocco. Tools that run 100% in your browser. Zero uploads. Zero tracking. No account. No watermark.',
+    canonical: 'https://tindry.com/about',
+    noindex: false,
+  },
   'contact': {
     title: 'Contact Tindry',
     description: 'Get in touch with the Tindry team for questions, feedback, or technical inquiries.',
