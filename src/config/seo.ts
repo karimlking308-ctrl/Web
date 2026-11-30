@@ -26,49 +26,49 @@ export const SEO_CONFIGS: Record<string, PageSeoConfig> = {
     schemaType: 'WebApplication',
   },
   'mp4-to-mp3': {
-    title: 'MP4 to MP3 - Extract Audio in Seconds Offline | Tindry',
+    title: 'MP4 to MP3 Converter - Free, Extract Audio in Seconds',
     description:
-      'Free MP4 to MP3 converter. Extract audio in seconds. 100% private, no uploads, works offline in your browser.',
+      'Convert MP4 to MP3 free in seconds. Extract audio from any video, no sign up, works on mobile and desktop.',
     canonicalPath: '/mp4-to-mp3',
     h1: 'MP4 to MP3 Converter',
     schemaType: 'WebApplication',
   },
   'webm-to-mp4': {
-    title: 'WebM to MP4 Converter - Fast Video Conversion | Tindry',
+    title: 'WebM to MP4 Converter - Free, Play Anywhere, No Sign Up',
     description:
-      'Convert WebM to MP4 free. Fast video conversion in browser. No uploads, 100% offline and private.',
+      'Convert WebM to MP4 free. Make your video play on any device, instant and no sign up required.',
     canonicalPath: '/webm-to-mp4',
     h1: 'WebM to MP4 Converter',
     schemaType: 'WebApplication',
   },
   'merge-pdf': {
-    title: 'Merge PDF Free Online - No Sign Up, 100% Private',
+    title: 'Merge PDF Online - Free, Combine PDFs in 1 Click',
     description:
-      'Merge PDF files for free online. No sign-up, no upload, 100% private. Combine multiple PDFs in seconds directly in your browser.',
+      'Merge PDF files free online. Combine multiple PDFs into one in 1 click, no sign up, 100% private.',
     canonicalPath: '/merge-pdf',
     h1: 'Merge PDF Free Online',
     schemaType: 'WebApplication',
   },
   'jpg-to-pdf': {
-    title: 'JPG to PDF Converter - Free & Offline | Tindry',
+    title: 'JPG to PDF Converter - Free, Turn Images to PDF Instantly',
     description:
-      'Convert JPG to PDF free. Turn images to PDF online, no upload, 100% private, offline converter.',
+      'Convert JPG to PDF free instantly. Turn your images into a clean PDF in seconds, no sign up.',
     canonicalPath: '/jpg-to-pdf',
     h1: 'JPG to PDF Converter',
     schemaType: 'WebApplication',
   },
   'pdf-to-jpg': {
-    title: 'PDF to JPG Converter - Extract Images Free | Tindry',
+    title: 'PDF to PNG Converter - Free, High Quality, No Sign Up',
     description:
-      'Convert PDF to JPG free. Extract images from PDF online, no upload, private & offline.',
+      'Convert PDF to PNG free in high quality. Extract pages as images instantly, no sign up needed.',
     canonicalPath: '/pdf-to-jpg',
     h1: 'PDF to JPG Converter',
     schemaType: 'WebApplication',
   },
   'compress-image': {
-    title: 'Compress Image - Reduce Size No Quality Loss | Tindry',
+    title: 'Compress Image - Free, Reduce Size Without Losing Quality',
     description:
-      'Compress images online free. Reduce size with no quality loss. 100% private, no uploads, files stay in browser.',
+      'Compress image free online. Reduce image size without losing quality, works for JPG, PNG, WebP.',
     canonicalPath: '/compress-image',
     h1: 'Compress Image',
     schemaType: 'WebApplication',
