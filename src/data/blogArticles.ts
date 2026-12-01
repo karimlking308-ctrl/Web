@@ -1,4 +1,4 @@
-// Total articles: 13
+// Total articles: 23
 export interface BlogArticle {
   slug: string;
   title: string;
@@ -1459,6 +1459,906 @@ export const BLOG_ARTICLES: BlogArticle[] = [
               question: 'How do I ensure my invoice file size is small enough to email?',
               answer: 'Before merging photos of your receipts or stamps into your final invoice PDF, pass them through our offline image compressor to reduce their resolution and file size locally in your browser.'
             }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    slug: 'how-to-build-a-professional-cv-for-free-in-5-minutes',
+    title: 'How to Build a Professional CV for Free in 5 Minutes',
+    excerpt: 'Create a clean, job-ready CV with 6 templates, photo upload, optional QR code, and instant PDF or PNG download directly in your browser with zero sign-up.',
+    date: 'Dec 1, 2026',
+    readTime: '4 min read',
+    author: 'Abdo',
+    authorBio: 'Abdo, founder from Fes, Morocco',
+    metaTitle: 'How to Build a Professional CV for Free in 5 Minutes | Tindry',
+    metaDescription: 'Build a job-ready CV in 5 minutes for free in your browser. Pick from 6 templates, add a photo or QR code, and download PDF or PNG with no sign-up.',
+    keywords: 'build professional cv free, free cv builder, create cv in 5 minutes',
+    toolLink: '/cv-builder',
+    toolLinkText: 'Build Your Free CV Now →',
+    content: {
+      sections: [
+        {
+          paragraphs: [
+            'Most job seekers lose hours fighting word processor margins, misaligned tables, and paywalled resume websites that ask for a credit card right when you click Download. Updating a CV should take five minutes, not an entire evening of formatting fixes.',
+            'Tindry solves this with a free, browser-based CV builder that lets you fill in your details, preview changes live, and export a polished resume immediately. Everything stays in your browser with no account creation, no watermarks, and no subscription traps.',
+            'Whether you are applying for your first internship or updating years of experience for a senior role, you can open the CV Builder now and walk out with a clean PDF or PNG ready for recruiters.'
+          ]
+        },
+        {
+          heading: 'Why Use Tindry CV Builder?',
+          level: 'h2',
+          paragraphs: [
+            'Speed and simplicity matter when a good job opening goes live. Instead of dragging text boxes around in a desktop document editor, Tindry gives you six structured layouts—Modern Blue, Classic White, Minimal Black, Creative Colorful, Professional Grey, and Canadian (ATS-friendly)—so your sections stay aligned automatically.',
+            'Privacy is just as important as speed. Your CV holds your phone number, email address, home city, work history, and sometimes your photo or date of birth. Because Tindry runs inside your browser rather than uploading your resume to an external database, your personal information stays under your control.',
+            'The builder also fits international hiring habits. You can include an optional profile photo, add languages and hobbies, toggle a scannable QR code directly on your CV, save your details as a contact card, and download the finished resume as either a sharp PDF or a PNG image.'
+          ]
+        },
+        {
+          heading: 'How to Build Your CV in 3 Simple Steps',
+          level: 'h2',
+          steps: [
+            {
+              title: 'Step 1: Open the CV Builder and Pick a Template',
+              desc: 'Go to /cv-builder in your browser on desktop or mobile and choose one of the six templates—such as Modern Blue for tech roles, Classic White for formal applications, or Canadian for clean ATS parsing.'
+            },
+            {
+              title: 'Step 2: Fill In Your Experience, Education, and Skills',
+              desc: 'Enter your contact info, short bio, work history, education, skills, and languages. You can also upload an optional portrait photo—use /background-remover.html first if your headshot has a cluttered background—and toggle the QR code option if desired.'
+            },
+            {
+              title: 'Step 3: Download Your Finished CV as PDF or PNG',
+              desc: 'Review the live preview to make sure spacing looks balanced, then click Download as PDF for job portals or Download as Image (PNG) for quick mobile sharing. You can also save your info as a contact file.'
+            }
+          ]
+        },
+        {
+          heading: 'Helpful Tips for a Stronger CV',
+          level: 'h2',
+          paragraphs: [
+            'Lead with measurable outcomes instead of generic job duties. Writing "Cut onboarding time by 30% for new clients" tells a hiring manager far more than "Responsible for client onboarding." Keep your short bio to two or three focused sentences tailored to the role.',
+            'Match your layout to where you are applying. In North America and many automated applicant tracking systems (ATS), employers prefer a clean single-column layout without photos, date of birth, or marital status—making the Canadian template a smart choice. For European, Middle Eastern, or design roles where a headshot is customary, Modern Blue or Creative Colorful works well.',
+            'Always send a PDF unless an employer specifically asks for a Word document. PDF keeps fonts and margins consistent across Windows, Mac, and mobile screens. If a portal rejects large resume files because of a high-resolution headshot, shrink your photo first with /compress-image before uploading it into the builder.'
+          ]
+        },
+        {
+          heading: 'Frequently Asked Questions',
+          level: 'h2',
+          faqs: [
+            {
+              question: 'Is the Tindry CV Builder really free without watermarks?',
+              answer: 'Yes. You can fill out your CV, switch between all 6 templates, and download clean PDF or PNG files completely free with no watermarks and no sign-up wall.'
+            },
+            {
+              question: 'Which template is best for ATS job portals?',
+              answer: 'The Canadian template is structured specifically around clean ATS conventions, and Minimal Black or Classic White also keep headings clear and easy for automated resume parsers to read.'
+            },
+            {
+              question: 'Can I add a photo and QR code to my CV?',
+              answer: 'Yes. You can upload a photo directly from your device and switch "Show QR on CV" on or off whenever you want recruiters to scan your contact details.'
+            },
+            {
+              question: 'Does Tindry store my resume on a server?',
+              answer: 'No. Your CV data stays locally in your browser rather than being saved to a remote account, and you can use the Reset / Clear button (with a confirmation check) anytime you want to start fresh.'
+            }
+          ]
+        },
+        {
+          heading: 'Ready to Create Your CV?',
+          level: 'h2',
+          paragraphs: [
+            'You do not need expensive design software or a paid resume subscription to stand out to employers. Open the free Tindry CV Builder below, pick a layout that fits your industry, and export your job-ready PDF in minutes.'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    slug: 'how-to-split-pdf-pages-for-free-without-uploading',
+    title: 'How to Split PDF Pages for Free Without Uploading',
+    excerpt: 'Extract exact page ranges or individual pages from confidential PDF files locally in your browser with zero uploads, no sign-up, and instant downloads.',
+    date: 'Dec 1, 2026',
+    readTime: '4 min read',
+    author: 'Abdo',
+    authorBio: 'Abdo, founder from Fes, Morocco',
+    metaTitle: 'How to Split PDF Pages for Free Without Uploading | Tindry',
+    metaDescription: 'Extract specific pages or page ranges from any PDF for free directly in your browser. Zero file uploads, no watermarks, and no sign-up required.',
+    keywords: 'split pdf without uploading, extract pdf pages free offline, split pdf pages',
+    toolLink: '/split-pdf',
+    toolLinkText: 'Split Your PDF Offline →',
+    content: {
+      sections: [
+        {
+          paragraphs: [
+            'You only need pages 4 through 7 of a 60-page contract, or just the signed last page of a bank statement—yet most "free" online PDF splitters force you to upload the entire sensitive document to a remote server before you can extract a single sheet.',
+            'Tindry lets you split PDF pages right inside your browser with zero file uploads. Nothing is transmitted over the internet, no account is needed, and you get a clean extracted PDF in seconds.',
+            'Whether you are pulling tax receipts from an annual report or separating chapters from a study guide, you can open the Split PDF tool right now and keep every byte on your own device.'
+          ]
+        },
+        {
+          heading: 'Why Use Tindry Split PDF?',
+          level: 'h2',
+          paragraphs: [
+            'Uploading an entire multi-page PDF just to save two pages exposes data you never even wanted to share—such as full account numbers, salary slips, or unrelated client annexes sitting elsewhere in the file. Client-side splitting removes that risk completely because your browser reads and processes the PDF locally.',
+            'Tindry gives you two focused extraction modes that cover nearly every daily document task. Use Page Range mode when you want a continuous block of pages (like 1-3 or 10-18), or switch to Specific Pages mode when you want non-consecutive pages (like 1,3,5) bundled into one new PDF.',
+            'Because processing runs on your own device rather than a crowded cloud queue, even large PDFs split almost instantly—with no daily task limits, no paywalled downloads, and no watermarks. Students pulling single textbook chapters, accountants separating monthly invoices, and job applicants trimming multi-certificate scans all get immediate control without leaving a trace online.'
+          ]
+        },
+        {
+          heading: 'How to Split a PDF in 3 Simple Steps',
+          level: 'h2',
+          steps: [
+            {
+              title: 'Step 1: Open Split PDF and Select Your File',
+              desc: 'Visit /split-pdf and drop your PDF document into the tool or choose it from your phone or computer. Your browser loads the page count locally with zero network upload.'
+            },
+            {
+              title: 'Step 2: Choose Page Range or Specific Pages',
+              desc: 'Select Page Range and type a continuous span like 1-3, or select Specific Pages and enter comma-separated numbers like 1,3,5 to pull only the pages you need.'
+            },
+            {
+              title: 'Step 3: Click Split PDF and Download',
+              desc: 'Press Split PDF to build your new file locally in milliseconds, then click Download PDF. If you later need to recombine extracted sections with another document, use /merge-pdf offline.'
+            }
+          ]
+        },
+        {
+          heading: 'Helpful Tips for Cleaner PDF Extraction',
+          level: 'h2',
+          paragraphs: [
+            'Double-check page numbering inside your PDF viewer before splitting. Printed page numbers at the bottom of a book or report often differ from actual PDF page indices when cover pages, Roman numerals, or blank separator sheets sit at the front of the file.',
+            'Use Specific Pages mode to remove unwanted pages quickly. Instead of deleting pages one by one, simply list the exact pages you want to keep—for example, entering 1,2,4,5 skips page 3 cleanly in a single pass. Always open your extracted PDF right after downloading to confirm signatures, tables, and headers landed in the right order.',
+            'After extracting only the necessary pages, check the file size if you are submitting to a strict email or visa portal. Often cutting unused appendices reduces size dramatically on its own, and if the extracted PDF is still slightly heavy you can shrink it further with /compress-pdf or save individual pages as images using /pdf-to-jpg.'
+          ]
+        },
+        {
+          heading: 'Frequently Asked Questions',
+          level: 'h2',
+          faqs: [
+            {
+              question: 'Are my PDF pages uploaded to Tindry servers when I split them?',
+              answer: 'No. Splitting happens 100% locally inside your browser memory. Your document never leaves your laptop or phone.'
+            },
+            {
+              question: 'Can I extract non-consecutive pages like pages 1, 4, and 9?',
+              answer: 'Yes. Choose the Specific Pages option and enter comma-separated page numbers (for example, 1,4,9) to combine only those pages into a new PDF.'
+            },
+            {
+              question: 'Will splitting a PDF reduce text or image sharpness?',
+              answer: 'No. Tindry copies the original PDF pages directly without re-rasterizing text, so vector fonts, lines, and graphics keep their original clarity.'
+            },
+            {
+              question: 'Is there a limit on how many times I can split PDFs?',
+              answer: 'No. You can split as many documents as you want for free, with no hourly locks or account sign-ups.'
+            }
+          ]
+        },
+        {
+          heading: 'Split Your PDF Privately Today',
+          level: 'h2',
+          paragraphs: [
+            'Keep confidential contracts, tax forms, and personal records off remote servers. Open Tindry Split PDF below to extract the exact pages you need in seconds.'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    slug: 'how-to-compress-pdf-to-100kb-for-free-online',
+    title: 'How to Compress PDF to 100KB for Free Online',
+    excerpt: 'Shrink bloated PDF documents toward strict 100KB upload limits for free in your browser using Low, Medium, and High local optimization with zero uploads.',
+    date: 'Dec 1, 2026',
+    readTime: '4 min read',
+    author: 'Abdo',
+    authorBio: 'Abdo, founder from Fes, Morocco',
+    metaTitle: 'How to Compress PDF to 100KB for Free Online | Tindry',
+    metaDescription: 'Learn how to shrink heavy PDFs toward strict 100KB portal limits free in your browser using Low, Medium, and High compression with zero uploads.',
+    keywords: 'compress pdf to 100kb free, reduce pdf file size offline, compress pdf',
+    toolLink: '/compress-pdf',
+    toolLinkText: 'Compress Your PDF Free →',
+    content: {
+      sections: [
+        {
+          paragraphs: [
+            'Government portals, job application sites, university admissions forms, and scholarship boards frequently enforce tight file caps—sometimes as strict as 100KB or 200KB per PDF. Watching an upload fail because your resume or certificate is 480KB instead of under 100KB is frustrating when a deadline is minutes away.',
+            'Tindry offers a free, private Compress PDF tool that shrinks PDF file weight directly in your browser without uploading sensitive IDs or certificates to third-party servers. You can pick between Low, Medium, and High optimization levels depending on how much excess data your file contains.',
+            'While no lossless optimizer can guarantee every multi-page photo scan drops to 100KB on its own, combining Tindry\'s local PDF compression with smart document prep gives you the best chance of hitting strict portal limits safely.'
+          ]
+        },
+        {
+          heading: 'Why Use Tindry Compress PDF?',
+          level: 'h2',
+          paragraphs: [
+            'Many PDFs are bloated not because of the visible text on the page, but because of hidden baggage inside the file structure—redundant metadata, uncompacted object streams, editing history, and unused resource objects left behind by desktop software.',
+            'Tindry strips away that unnecessary weight cleanly inside your browser across three clear tiers: Low applies object stream packing and basic metadata cleanup, Medium adds full metadata removal and stream compression, and High performs a deep PDF rebuild with unused object cleanup.',
+            'Because everything executes locally on your device, private documents like resumes, diplomas, tax letters, and signed agreements stay completely off external servers—and you never run into watermarks or paid "Pro compression" locks. You see the exact size drop before downloading.'
+          ]
+        },
+        {
+          heading: 'How to Compress a PDF in 3 Simple Steps',
+          level: 'h2',
+          steps: [
+            {
+              title: 'Step 1: Open Compress PDF and Drop Your Document',
+              desc: 'Go to /compress-pdf in your browser and select the PDF file you need to shrink. Your file loads into local memory instantaneously without uploading.'
+            },
+            {
+              title: 'Step 2: Choose Low, Medium, or High Compression',
+              desc: 'For strict caps like 100KB, choose High compression so Tindry runs a deep PDF rebuild, removes metadata, packs streams, and clears unused objects.'
+            },
+            {
+              title: 'Step 3: Compress and Check Your New File Size',
+              desc: 'Click Compress PDF and review the before-and-after file size. If your PDF started as oversized camera scans and still sits above 100KB, shrink the source photos first using /compress-image and rebuild the PDF at /jpg-to-pdf.'
+            }
+          ]
+        },
+        {
+          heading: 'Helpful Tips for Reaching 100KB Limits',
+          level: 'h2',
+          paragraphs: [
+            'Know the difference between text-based PDFs and scanned-image PDFs. A text-heavy CV exported from a word processor or /cv-builder often drops near or below 100KB cleanly once unused objects and metadata are stripped. A 10-page smartphone scan made of 12-megapixel photos cannot shrink to 100KB through structural PDF cleanup alone without resizing or compressing the images inside it.',
+            'Remove pages you do not need before compressing. If an upload form only asked for page 1 of a 5-page document, extract just that page first with /split-pdf so you are not carrying four extra pages of weight.',
+            'When working from camera photos of IDs or paper certificates, resize oversized dimensions and optimize image quality at 65%–75% in /compress-image before turning them into a PDF. Also avoid scanning paper forms at 600 DPI when 150 DPI keeps every stamp and signature easy to read while using far fewer kilobytes.'
+          ]
+        },
+        {
+          heading: 'Frequently Asked Questions',
+          level: 'h2',
+          faqs: [
+            {
+              question: 'Can every PDF be compressed down to 100KB?',
+              answer: 'No honest tool can guarantee 100KB for every file. Text-only or lightly illustrated PDFs often shrink to around 100KB easily, whereas high-resolution multi-page image scans usually require compressing or resizing the source images first.'
+            },
+            {
+              question: 'What is the difference between Low, Medium, and High compression?',
+              answer: 'Low packs object streams and cleans basic metadata; Medium performs full metadata removal and stream compression; High runs a deep PDF rebuild and removes unused objects for maximum structural savings.'
+            },
+            {
+              question: 'Will compressing my PDF make the text blurry?',
+              answer: 'No. Because Tindry cleans metadata, packs streams, and rebuilds unused PDF objects without rasterizing crisp fonts into low-res bitmaps, your text stays sharp.'
+            },
+            {
+              question: 'Is it safe to compress bank statements or ID PDFs here?',
+              answer: 'Yes. All compression runs locally inside your browser memory, so zero bytes of your document are ever uploaded to a server.'
+            }
+          ]
+        },
+        {
+          heading: 'Shrink Your PDF Safely Now',
+          level: 'h2',
+          paragraphs: [
+            'Stop fighting upload size errors or risking confidential PDFs on remote servers. Try Tindry Compress PDF below to trim unnecessary file weight in seconds.'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    slug: 'how-to-convert-pdf-to-word-without-losing-formatting',
+    title: 'How to Convert PDF to Word Without Losing Formatting',
+    excerpt: 'Turn text-based PDFs into editable Word (.docx) files privately in your browser, plus practical tips to keep paragraphs and document structure clean.',
+    date: 'Dec 1, 2026',
+    readTime: '4 min read',
+    author: 'Abdo',
+    authorBio: 'Abdo, founder from Fes, Morocco',
+    metaTitle: 'How to Convert PDF to Word Without Losing Formatting | Tindry',
+    metaDescription: 'Convert PDF documents into editable Word (.docx) files privately in your browser, with practical tips for keeping text structure clean and readable.',
+    keywords: 'pdf to word without losing formatting, convert pdf to docx offline, private pdf to word',
+    toolLink: '/pdf-to-word',
+    toolLinkText: 'Convert PDF to Word Free →',
+    content: {
+      sections: [
+        {
+          paragraphs: [
+            'Receiving a contract, report, or syllabus locked inside a PDF when you only need to update three paragraphs is one of the most common office headaches. Copying and pasting directly from a PDF viewer usually dumps broken line breaks, weird spacing, and stray symbols into Word.',
+            'Tindry\'s PDF to Word tool converts PDF documents into clean, editable Microsoft Word (.docx) files completely inside your browser. There are no server uploads, no sign-ups, and no limits on confidential work files.',
+            'Understanding how PDF text extraction works—and where formatting limits exist—helps you get the cleanest editable document right away without handing private drafts to cloud converters.'
+          ]
+        },
+        {
+          heading: 'Why Use Tindry PDF to Word?',
+          level: 'h2',
+          paragraphs: [
+            'Most online PDF-to-Word websites upload your entire contract, legal brief, or resume to remote processing servers. For anyone handling NDAs, HR records, client proposals, or academic manuscripts, sending raw documents to third-party backends creates unnecessary exposure.',
+            'Tindry runs locally using browser-side PDF parsing and DOCX generation. It reads text runs in reading order, strips invalid control characters and null bytes that can corrupt Word XML files, and packages crisp paragraph objects into a standard `.docx` download.',
+            'It is honest about what browser extraction does best: clean text-based PDFs (reports, letters, essays, standard agreements) convert into tidy editable paragraphs you can revise immediately in Microsoft Word, Google Docs, or LibreOffice—without sign-up walls or daily quotas.'
+          ]
+        },
+        {
+          heading: 'How to Convert PDF to Word in 3 Simple Steps',
+          level: 'h2',
+          steps: [
+            {
+              title: 'Step 1: Open the Private PDF to Word Converter',
+              desc: 'Navigate to /pdf-to-word in your browser and select or drop the PDF document you want to edit. Processing starts locally without uploading your file.'
+            },
+            {
+              title: 'Step 2: Let Your Browser Extract and Clean the Text',
+              desc: 'Wait a moment as the local engine reads the PDF pages, orders text streams, and builds clean DOCX paragraphs inside browser memory.'
+            },
+            {
+              title: 'Step 3: Download Your Editable .docx File',
+              desc: 'Click Download Word (.docx) to save your document. If you only needed to edit a few pages of a huge manual, extract just those pages first at /split-pdf to keep your Word output short and tidy.'
+            }
+          ]
+        },
+        {
+          heading: 'Helpful Tips for Clean Formatting Results',
+          level: 'h2',
+          paragraphs: [
+            'Check whether your PDF contains real selectable text before converting. Try highlighting a sentence in your PDF viewer: if the cursor selects words, it is a text PDF and converts well; if the whole page highlights like one picture, it is a scanned image rather than embedded text, so a pure text-stream converter cannot turn pixels into editable paragraphs without OCR.',
+            'Expect minor manual polish on complex layouts. Multi-column newsletters, heavy financial tables, decorative sidebars, and custom visual brochures store text by exact page coordinates rather than flowing paragraphs—so no browser converter can guarantee 100% pixel-identical layout on intricate magazine designs. Knowing that up front saves frustration.',
+            'Once you open the `.docx` file in Word or LibreOffice, use built-in Styles (Heading 1, Normal) to reapply clean spacing and consistent fonts in seconds. Keep a copy of the original PDF beside your editor when checking numbers or clause lists, and when your edits are done you can export back to PDF cleanly or combine updated sections with existing PDFs via /merge-pdf.'
+          ]
+        },
+        {
+          heading: 'Frequently Asked Questions',
+          level: 'h2',
+          faqs: [
+            {
+              question: 'Will my converted Word document keep 100% identical formatting?',
+              answer: 'Standard single-column text documents retain clean paragraphs and readable structure well, though complex multi-column designs, heavy tables, or custom graphics may need brief layout adjustments after opening in Word.'
+            },
+            {
+              question: 'Does it work on scanned PDFs that are just photos?',
+              answer: 'Tindry extracts embedded PDF text streams privately in your browser without server OCR, so scanned image-only PDFs will not yield editable text unless text was already embedded.'
+            },
+            {
+              question: 'Are my confidential contracts uploaded during conversion?',
+              answer: 'Never. Both PDF reading and DOCX file generation run strictly inside your own browser memory with zero remote uploads.'
+            },
+            {
+              question: 'Which apps can open the downloaded .docx file?',
+              answer: 'The output uses standard Office Open XML (.docx) formatting, so it opens smoothly in Microsoft Word, Google Docs, Apple Pages, and LibreOffice Writer.'
+            }
+          ]
+        },
+        {
+          heading: 'Convert Your PDF Privately Now',
+          level: 'h2',
+          paragraphs: [
+            'Turn static PDFs into editable Word files without risking client confidentiality or installing bulky software. Open Tindry PDF to Word below to get started.'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    slug: 'how-to-convert-webm-to-mp4-for-free-online',
+    title: 'How to Convert WebM to MP4 for Free Online',
+    excerpt: 'Convert browser screen recordings and downloaded WebM clips into universally playable H.264 MP4 videos free in your browser with zero uploads.',
+    date: 'Dec 1, 2026',
+    readTime: '4 min read',
+    author: 'Abdo',
+    authorBio: 'Abdo, founder from Fes, Morocco',
+    metaTitle: 'How to Convert WebM to MP4 for Free Online | Tindry',
+    metaDescription: 'Turn browser WebM recordings into universally playable H.264 MP4 videos free in your browser. No uploads, no watermarks, and no sign-up.',
+    keywords: 'webm to mp4 free online, convert webm to mp4 without upload, webm converter',
+    toolLink: '/webm-to-mp4',
+    toolLinkText: 'Convert WebM to MP4 Free →',
+    content: {
+      sections: [
+        {
+          paragraphs: [
+            'Most browser screen recorders, online meeting captures, and Chrome extensions save video in `.webm` format. While WebM plays fine inside modern web browsers, the moment you send that video to an iPhone, drop it into Apple Photos, embed it in PowerPoint, or upload it to certain social platforms, playback stalls or fails outright.',
+            'Tindry gives you a free WebM to MP4 converter that runs directly in your browser using local WebAssembly video processing. You can turn incompatible `.webm` recordings into standard H.264 / AAC `.mp4` files without uploading private screen captures to remote servers.',
+            'There are no watermarks, no account prompts, and no slow upload queues—just pick your recording and save a universal MP4 video ready for phones, presentations, and editing timelines.'
+          ]
+        },
+        {
+          heading: 'Why Use Tindry WebM to MP4?',
+          level: 'h2',
+          paragraphs: [
+            'MP4 using H.264 video and AAC audio remains the gold standard for universal playback across iOS, Android, macOS QuickTime, Windows Media Player, smart TVs, WhatsApp, and editing apps like Premiere or CapCut. Converting WebM to MP4 solves "unsupported file format" errors permanently so clients and teammates can watch your clip on any screen.',
+            'Unlike cloud video converters that force you to upload hundreds of megabytes of private product demos, bug reports, or personal screen recordings, Tindry processes files up to 250 MB right on your device. Keeping screen recordings off external servers protects internal dashboards, browser tabs, and client work that might appear on screen.',
+            'You also avoid frustrating free-tier traps such as 720p resolution caps, sluggish server queues, or corner watermarks slapped over your tutorial recordings.'
+          ]
+        },
+        {
+          heading: 'How to Convert WebM to MP4 in 3 Simple Steps',
+          level: 'h2',
+          steps: [
+            {
+              title: 'Step 1: Open the WebM to MP4 Converter',
+              desc: 'Go to /webm-to-mp4 and drop your `.webm` video (up to 250 MB) into the uploader or choose it from your device storage.'
+            },
+            {
+              title: 'Step 2: Start Local Transcoding',
+              desc: 'Click the convert button to initialize the browser conversion engine. Watch the progress bar as your WebM stream converts into standard H.264 / AAC MP4 locally.'
+            },
+            {
+              title: 'Step 3: Download Your Universal MP4 File',
+              desc: 'Click Download MP4 once finished. If you also want an audio-only track from an MP4 video afterward for podcasts or voice notes, run it through /mp4-to-mp3.'
+            }
+          ]
+        },
+        {
+          heading: 'Helpful Tips for Smoother Video Conversion',
+          level: 'h2',
+          paragraphs: [
+            'Keep your browser tab active and open while transcoding runs. Because WebAssembly uses your laptop or phone CPU directly to re-encode video frames into H.264, switching away on mobile devices or putting your computer to sleep can pause browser execution.',
+            'Close unnecessary heavy browser tabs before converting longer recordings. Video encoding is CPU- and memory-intensive inside a browser tab, so freeing up system RAM helps conversion finish noticeably faster and prevents mobile browsers from reloading the tab mid-process.',
+            'Verify your file size stays within the 250 MB browser memory ceiling. Long 4K captures grow quickly, so recording at 1080p when capturing tutorials keeps file sizes manageable. Finally, test the exported MP4 quickly in QuickTime or your phone gallery before sharing with a client or posting to social media to confirm audio and video stay cleanly synced.'
+          ]
+        },
+        {
+          heading: 'Frequently Asked Questions',
+          level: 'h2',
+          faqs: [
+            {
+              question: 'Why won\'t WebM files play on iPhone or QuickTime?',
+              answer: 'Apple iOS Photos and older desktop media players expect standard H.264/AAC MP4 containers rather than WebM VP8/VP9 streams, so converting to MP4 ensures reliable playback across devices.'
+            },
+            {
+              question: 'What is the maximum WebM file size I can convert on Tindry?',
+              answer: 'Tindry supports WebM files up to 250 MB directly inside your browser memory without requiring server uploads.'
+            },
+            {
+              question: 'Are my screen recordings uploaded to any server?',
+              answer: 'No. Video transcoding happens locally in your browser via WebAssembly, keeping confidential screen captures and demos completely private.'
+            },
+            {
+              question: 'Does Tindry add a watermark to converted MP4 videos?',
+              answer: 'No. Your converted MP4 downloads clean without logos, intros, or watermarks.'
+            }
+          ]
+        },
+        {
+          heading: 'Make Any WebM Video Play Everywhere',
+          level: 'h2',
+          paragraphs: [
+            'Stop dealing with unplayable screen recordings across phones, presentations, and editing suites. Open Tindry WebM to MP4 below and convert your video privately in your browser.'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    slug: 'how-to-convert-pdf-to-jpg-in-high-quality',
+    title: 'How to Convert PDF to JPG in High Quality',
+    excerpt: 'Render PDF pages into crisp, high-resolution JPG images or a single ZIP archive offline in your browser with adjustable quality and scale controls.',
+    date: 'Dec 1, 2026',
+    readTime: '4 min read',
+    author: 'Abdo',
+    authorBio: 'Abdo, founder from Fes, Morocco',
+    metaTitle: 'How to Convert PDF to JPG in High Quality | Tindry',
+    metaDescription: 'Turn PDF pages into crisp, high-resolution JPG images or a single ZIP archive offline in your browser with custom quality and scale settings.',
+    keywords: 'convert pdf to jpg high quality, pdf to jpg offline, extract images from pdf',
+    toolLink: '/pdf-to-jpg',
+    toolLinkText: 'Convert PDF to JPG Free →',
+    content: {
+      sections: [
+        {
+          paragraphs: [
+            'Taking manual screenshots of a PDF page almost always leaves you with fuzzy text, clipped margins, or low-resolution images that look terrible inside presentations, blog posts, or social media carousels.',
+            'Tindry\'s PDF to JPG converter renders every page of your PDF directly in your browser at high resolution—with adjustable quality and scale settings so small fonts, charts, and diagrams stay crisp. You can save individual pages or download every page at once in a single ZIP archive.',
+            'Because rendering runs locally in your browser with zero uploads, private invoices, slide decks, and scanned certificates never touch an external server.'
+          ]
+        },
+        {
+          heading: 'Why Use Tindry PDF to JPG?',
+          level: 'h2',
+          paragraphs: [
+            'Quality control makes all the difference when turning documents into images. Standard online converters often lock resolution to blurry 72 DPI previews unless you subscribe to a paid plan. Tindry defaults to high-clarity rendering (2.0x scale and 92% quality) and lets you tune those controls before converting so printed charts and fine labels remain legible.',
+            'Convenience for multi-page documents matters just as much. Converting a 15-page slide deck, e-book preview, or product catalog gives you preview cards for every single page, allowing you to download one specific page or grab the entire set inside one `.zip` archive.',
+            'Privacy stays built in by design. Whether you are turning a confidential design proof into preview images for a client or exporting a receipt for an expense app, your PDF stays strictly inside local browser memory.'
+          ]
+        },
+        {
+          heading: 'How to Convert PDF to JPG in 3 Simple Steps',
+          level: 'h2',
+          steps: [
+            {
+              title: 'Step 1: Open PDF to JPG and Load Your Document',
+              desc: 'Go to /pdf-to-jpg and drop your PDF into the uploader. Your browser reads the pages locally with zero server upload.'
+            },
+            {
+              title: 'Step 2: Adjust Scale and Quality Settings',
+              desc: 'Keep the default high-quality settings or raise the scale for sharper print-friendly typography, then click Convert to render each PDF page.'
+            },
+            {
+              title: 'Step 3: Download Single Pages or the Full ZIP',
+              desc: 'Save individual JPG pages right from the grid or download the complete `-jpg-pages.zip` bundle. If you need specific social post dimensions afterward, crop them cleanly at /image-resizer.'
+            }
+          ]
+        },
+        {
+          heading: 'Helpful Tips for Crisp PDF-to-JPG Output',
+          level: 'h2',
+          paragraphs: [
+            'Increase the rendering scale when your PDF has fine print, spreadsheets, or architectural lines. Higher scale multiplies the pixel width and height before encoding the JPG, keeping small numbers and thin borders sharp even if someone zooms in on a phone screen.',
+            'If you only want 2 pages from a 50-page booklet, extract those 2 pages first using /split-pdf before converting to JPG. Converting only the pages you need saves rendering time, memory, and disk space, and avoids digging through dozens of extra image files.',
+            'Balance image quality with file weight depending on where the images will live. Keep 90%+ quality for slide decks, portfolios, and print proofs; if you are publishing converted pages on a blog or emailing them to a client, passing the exported JPGs through /compress-image keeps pages loading fast on mobile networks.'
+          ]
+        },
+        {
+          heading: 'Frequently Asked Questions',
+          level: 'h2',
+          faqs: [
+            {
+              question: 'Why do screenshots of PDFs look blurrier than using PDF to JPG?',
+              answer: 'Screenshots capture only your screen\'s display pixels at the current zoom level, whereas Tindry renders the vector PDF page onto a scaled high-resolution canvas before saving the JPG.'
+            },
+            {
+              question: 'Can I download all pages of a multi-page PDF at once?',
+              answer: 'Yes. In addition to single-page JPG downloads, Tindry packages multi-page conversions into a convenient `.zip` archive you can download in one click.'
+            },
+            {
+              question: 'Does Tindry upload my PDF files to convert them?',
+              answer: 'No. PDF rendering runs locally inside your browser using client-side JavaScript, keeping sensitive files private on your device.'
+            },
+            {
+              question: 'Are there page limits or watermarks?',
+              answer: 'No. Tindry imposes no watermarks, no account requirement, and no artificial page-count paywalls.'
+            }
+          ]
+        },
+        {
+          heading: 'Turn PDF Pages Into Crisp Images Now',
+          level: 'h2',
+          paragraphs: [
+            'Skip blurry screenshots and slow cloud queues. Open Tindry PDF to JPG below to export sharp, clean page images privately in seconds.'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    slug: 'how-to-convert-png-to-jpg-in-one-click',
+    title: 'How to Convert PNG to JPG in One Click',
+    excerpt: 'Convert bulky PNG screenshots and graphics into lightweight JPG photos offline in your browser, with clean white, black, or gray background fill options.',
+    date: 'Dec 1, 2026',
+    readTime: '4 min read',
+    author: 'Abdo',
+    authorBio: 'Abdo, founder from Fes, Morocco',
+    metaTitle: 'How to Convert PNG to JPG in One Click | Tindry',
+    metaDescription: 'Convert large PNG screenshots and graphics into lightweight JPG photos in your browser. Pick white, black, or gray background fill with zero uploads.',
+    keywords: 'png to jpg one click, convert png to jpg free offline, png transparency background jpg',
+    toolLink: '/png-to-jpg',
+    toolLinkText: 'Convert PNG to JPG Free →',
+    content: {
+      sections: [
+        {
+          paragraphs: [
+            'Screenshots, exported mockups, and downloaded graphics often save as PNG files that weigh several megabytes each—slowing down websites, bouncing from email attachments, or failing upload forms that strictly require `.jpg` files.',
+            'Tindry\'s PNG to JPG converter turns heavy PNGs into lightweight, universal JPG images right inside your browser with zero server uploads. Even better, it handles PNG transparency cleanly so logos or cutouts do not end up with ugly black boxes.',
+            'You can choose your background fill color, fine-tune JPG quality, and download your converted image immediately with no sign-up required.'
+          ]
+        },
+        {
+          heading: 'Why Use Tindry PNG to JPG?',
+          level: 'h2',
+          paragraphs: [
+            'File size reduction is the biggest reason to switch from PNG to JPG for photos and full-screen captures. Lossless PNG compression preserves every pixel exactly, which makes photographic PNGs unnecessarily huge—often five to ten times heavier than necessary. Converting to JPG frequently cuts file size by 60% to 85% with virtually identical visual clarity.',
+            'Transparency control solves the classic PNG-to-JPG gotcha. Because JPG does not support transparent backgrounds, careless converters sometimes turn clear alpha pixels pure black by accident. Tindry lets you pick between Clean White (#FFF), Pure Black (#000), or Light Gray (#F5F5F5) background fill before exporting so logos and product cutouts blend smoothly.',
+            'Local browser processing ensures client UI screenshots, financial dashboards, product previews, and scanned documents never get sent across the internet just to change file format.'
+          ]
+        },
+        {
+          heading: 'How to Convert PNG to JPG in 3 Simple Steps',
+          level: 'h2',
+          steps: [
+            {
+              title: 'Step 1: Open PNG to JPG and Drop Your Image',
+              desc: 'Open /png-to-jpg in your browser and select or drag your `.png` image into the converter. Loading happens locally on your device.'
+            },
+            {
+              title: 'Step 2: Pick Background Fill and Quality',
+              desc: 'Choose Clean White (#FFF), Pure Black (#000), or Light Gray (#F5F5F5) for any transparent areas, and set the Quality slider to balance sharpness and file size.'
+            },
+            {
+              title: 'Step 3: Download Your Converted JPG',
+              desc: 'Click Download JPG to save your lightweight file immediately. If you want to bundle several converted scans into a printable document afterward, use /jpg-to-pdf.'
+            }
+          ]
+        },
+        {
+          heading: 'Helpful Tips When Converting PNG to JPG',
+          level: 'h2',
+          paragraphs: [
+            'Keep Clean White (#FFF) selected when converting transparent logos, icons, signatures, or product cutouts destined for white web pages, resumes, or PDF forms. Choose Light Gray (#F5F5F5) for subtle catalog cards or Pure Black (#000) when placing graphics onto dark presentation slides.',
+            'Stay around 85%–92% quality for screenshots containing crisp UI text, tables, or charts. Dropping quality too low on text-heavy PNG screenshots can introduce fuzzy compression artifacts around small letters, whereas 85%+ keeps interfaces sharp while still cutting megabytes cleanly.',
+            'Always keep your original transparent PNG in a separate folder if you still need alpha transparency later for layered design work, because saving as JPG permanently flattens transparency. If you ever need to remove a solid background back into a transparent PNG, you can use /background-remover.html offline anytime, or shrink multiple JPGs further at /compress-image.'
+          ]
+        },
+        {
+          heading: 'Frequently Asked Questions',
+          level: 'h2',
+          faqs: [
+            {
+              question: 'Why did my transparent PNG turn black in another converter?',
+              answer: 'JPG images cannot store transparent pixels, so tools without a background fill step often default transparent alpha channels to black (0,0,0). Tindry lets you select Clean White, Pure Black, or Light Gray fill.'
+            },
+            {
+              question: 'How much smaller will my PNG become as a JPG?',
+              answer: 'For photos and rich desktop screenshots, converting PNG to JPG at 85% quality commonly cuts file size by 60% to 85%. Simple flat-color icons see smaller savings.'
+            },
+            {
+              question: 'Does PNG to JPG upload my screenshots to a server?',
+              answer: 'No. All image decoding, background filling, and JPG encoding run locally inside your browser using HTML5 Canvas.'
+            },
+            {
+              question: 'Can I convert a PNG that does not have transparency?',
+              answer: 'Yes. Solid PNG photos and screenshots convert directly to JPG without needing any transparency adjustments.'
+            }
+          ]
+        },
+        {
+          heading: 'Convert Your PNGs Privately Now',
+          level: 'h2',
+          paragraphs: [
+            'Stop fighting oversized screenshots and rejected upload forms. Open Tindry PNG to JPG below and switch formats cleanly in seconds.'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    slug: 'how-to-convert-webp-to-jpg-for-free',
+    title: 'How to Convert WEBP to JPG for Free',
+    excerpt: 'Turn web-saved WEBP images into universal JPG or lossless PNG files free in seconds right inside your browser—compatible with iPhone, Mac, and Windows.',
+    date: 'Dec 1, 2026',
+    readTime: '4 min read',
+    author: 'Abdo',
+    authorBio: 'Abdo, founder from Fes, Morocco',
+    metaTitle: 'How to Convert WEBP to JPG for Free | Tindry',
+    metaDescription: 'Convert downloaded WEBP images into universal JPG or lossless PNG files free in seconds inside your browser. Works on desktop and iPhone.',
+    keywords: 'webp to jpg free, convert webp to jpg iphone, webp to png converter offline',
+    toolLink: '/webp-to-jpg',
+    toolLinkText: 'Convert WEBP to JPG Free →',
+    content: {
+      sections: [
+        {
+          paragraphs: [
+            'Right-clicking a product photo or reference image online only to find it saved as `.webp` is a daily annoyance. Despite how common WebP has become across websites for fast page loading, plenty of desktop photo editors, office apps, print shops, and upload portals still reject `.webp` files.',
+            'Tindry\'s WEBP to JPG converter solves that incompatibility in seconds inside your browser. You can turn any `.webp` picture into a standard `.jpg`—or lossless `.png` when you want transparency preserved—without installing software or uploading files.',
+            'It works smoothly on Windows, Mac, Android, and iPhone browsers with zero accounts and zero watermarks.'
+          ]
+        },
+        {
+          heading: 'Why Use Tindry WEBP to JPG?',
+          level: 'h2',
+          paragraphs: [
+            'Universal compatibility saves time across daily workflows. Converting WebP to JPG makes saved graphics instantly usable inside Microsoft Word, PowerPoint, older Photoshop versions, e-commerce upload forms, print shops, and mobile messaging apps that choke on `.webp` containers.',
+            'Flexible output format support gives you an extra advantage over single-format tools. Inside Tindry\'s converter, you can pick JPG (Standard) for lightweight photographs or switch the Target Format dropdown to PNG (Lossless) whenever a WebP image has a transparent background you want to keep clear.',
+            'Client-side conversion keeps downloaded client assets, design references, and private images strictly inside your browser memory rather than routing them through remote server queues or retaining copies online.'
+          ]
+        },
+        {
+          heading: 'How to Convert WEBP to JPG in 3 Simple Steps',
+          level: 'h2',
+          steps: [
+            {
+              title: 'Step 1: Open the WEBP to JPG Converter',
+              desc: 'Visit /webp-to-jpg on your phone or computer and select or drag your `.webp` file into the drop zone.'
+            },
+            {
+              title: 'Step 2: Choose JPG or PNG and Quality Level',
+              desc: 'Keep Target Format set to JPG (Standard) for universal photos—or pick PNG (Lossless) to retain transparency—and tune the Quality slider as needed.'
+            },
+            {
+              title: 'Step 3: Download Your Converted Image',
+              desc: 'Click Download File to save your crisp JPG or PNG right away. If you need exact Instagram, YouTube, or LinkedIn pixel dimensions afterward, resize it offline at /image-resizer.'
+            }
+          ]
+        },
+        {
+          heading: 'Helpful Tips for Working With WEBP Images',
+          level: 'h2',
+          paragraphs: [
+            'Choose PNG (Lossless) instead of JPG when converting WebP stickers, transparent logos, badges, or UI icons. Switching to PNG keeps transparent cutouts clean rather than filling clear pixels with a solid background.',
+            'Use quality settings around 85% to 92% when converting WebP photos to JPG. Because WebP files downloaded from the web are already compressed once, choosing a higher JPG quality avoids stacking visible compression artifacts on top of existing WebP compression.',
+            'Watch dimensions and file size if you plan to upload converted images to a storefront or document portal. If your converted JPG turns out slightly too heavy for an email or web upload limit, trim extra kilobytes afterward with /compress-image—or bundle multiple converted product or receipt JPGs into a single document via /jpg-to-pdf.'
+          ]
+        },
+        {
+          heading: 'Frequently Asked Questions',
+          level: 'h2',
+          faqs: [
+            {
+              question: 'Why do websites save images as WEBP instead of JPG?',
+              answer: 'WebP creates smaller image files for faster web loading, which is why modern websites serve it automatically even though some desktop apps and upload forms still expect JPG or PNG.'
+            },
+            {
+              question: 'Does this WEBP to JPG converter work on iPhone?',
+              answer: 'Yes. You can open /webp-to-jpg directly in Safari or Chrome on iPhone and convert WebP files saved in your Files app into standard JPG photos.'
+            },
+            {
+              question: 'Can I keep transparency when converting a WEBP image?',
+              answer: 'Yes. Select PNG (Lossless) in the Target Format menu instead of JPG to preserve transparent backgrounds cleanly.'
+            },
+            {
+              question: 'Are my WEBP files uploaded anywhere?',
+              answer: 'No. Conversion runs completely inside your browser via HTML5 Canvas, with zero files sent to external servers.'
+            }
+          ]
+        },
+        {
+          heading: 'Convert WEBP Files Effortlessly Now',
+          level: 'h2',
+          paragraphs: [
+            'Stop getting blocked by `.webp` compatibility errors on desktop apps or upload forms. Open Tindry WEBP to JPG below and save universal JPG or PNG files in seconds.'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    slug: 'how-to-resize-images-for-instagram-tiktok-facebook',
+    title: 'How to Resize Images for Instagram, TikTok & Facebook',
+    excerpt: 'Resize photos to exact dimensions for Instagram Square, Portrait, Stories, TikTok Reels, Facebook, and YouTube offline in your browser with smart crop modes.',
+    date: 'Dec 1, 2026',
+    readTime: '4 min read',
+    author: 'Abdo',
+    authorBio: 'Abdo, founder from Fes, Morocco',
+    metaTitle: 'How to Resize Images for Instagram, TikTok & Facebook | Tindry',
+    metaDescription: 'Resize photos to exact dimensions for Instagram posts, TikTok Reels, Stories, Facebook, and YouTube offline in your browser with smart crop and fit modes.',
+    keywords: 'resize images for instagram tiktok facebook, social media image resizer free, instagram portrait size',
+    toolLink: '/image-resizer',
+    toolLinkText: 'Resize Your Images Free →',
+    content: {
+      sections: [
+        {
+          paragraphs: [
+            'Uploading a wide landscape photo straight to Instagram Stories, a TikTok cover, or a Facebook link preview almost always ends the same way: awkward auto-cropping slices off half a person\'s head, cuts off your headline text, or makes graphics look blurry after social compression.',
+            'Tindry\'s Image Resizer gives you instant, built-in presets for Instagram, Stories and Reels (including TikTok vertical format), Facebook, YouTube, X/Twitter, and LinkedIn—plus custom pixel inputs—all running locally in your browser with zero uploads.',
+            'You can preview how your photo fits, switch between Cover crop, Contain borders, or Stretch modes, and export the exact pixel size every platform expects.'
+          ]
+        },
+        {
+          heading: 'Why Use Tindry Image Resizer?',
+          level: 'h2',
+          paragraphs: [
+            'No more memorizing pixel charts before every post. Tindry includes one-click presets for IG Square (1080 × 1080), IG Portrait (1080 × 1350), Story / Reel (1080 × 1920—ideal for Instagram Stories/Reels and TikTok vertical graphics), FB Post (1200 × 630), YT Thumbnail (1280 × 720), YT Banner (2560 × 1440), X / Twitter (1200 × 675), and LinkedIn (1200 × 627).',
+            'Three Fit Modes protect your composition. Choose Cover (Crop to fill) to fill the entire frame cleanly edge-to-edge, Contain (Fit with borders) when you cannot afford to crop any part of a poster or flyer, or Stretch when adjusting matching ratios.',
+            'Because resizing renders on a local HTML5 Canvas in your browser, unreleased campaign visuals, client portraits, brand launches, and family photos stay private on your device with zero server uploads or watermarks.'
+          ]
+        },
+        {
+          heading: 'How to Resize Social Media Images in 3 Simple Steps',
+          level: 'h2',
+          steps: [
+            {
+              title: 'Step 1: Open Image Resizer and Upload Your Photo',
+              desc: 'Go to /image-resizer and pick any JPG, PNG, or WebP photo from your phone or laptop. Everything loads locally inside browser memory.'
+            },
+            {
+              title: 'Step 2: Click a Social Preset and Choose a Fit Mode',
+              desc: 'Select IG Square, IG Portrait, Story / Reel (1080 × 1920 for Instagram and TikTok), FB Post, or enter Custom pixel dimensions, then pick Cover, Contain, or Stretch.'
+            },
+            {
+              title: 'Step 3: Download Your Resized Image',
+              desc: 'Inspect the preview and click Download Resized Image. If your source photo is small and looks soft after enlarging, sharpen it first with /image-upscaler, or shrink large web exports at /compress-image.'
+            }
+          ]
+        },
+        {
+          heading: 'Helpful Tips for Better Social Media Visuals',
+          level: 'h2',
+          paragraphs: [
+            'Use IG Portrait (1080 × 1350) whenever possible for Instagram feed posts. A 4:5 vertical portrait takes up noticeably more vertical screen space in mobile feeds than a 1:1 square, giving your post stronger visual presence without getting cropped by the feed grid.',
+            'Leave breathing room around the edges on 1080 × 1920 TikTok covers and Instagram Stories. Platform captions, usernames, and engagement buttons sit over the bottom and right margins, so keeping important text and faces centered ensures nothing important gets covered.',
+            'Start from the largest original photo you have—such as an iPhone shot converted cleanly via /heic-to-jpg—rather than scaling a tiny messaging thumbnail upward. Downscaling a crisp high-res image to exact platform pixels always produces cleaner edges and richer color than stretching a small file.'
+          ]
+        },
+        {
+          heading: 'Frequently Asked Questions',
+          level: 'h2',
+          faqs: [
+            {
+              question: 'What image size should I use for TikTok and Instagram Reels/Stories?',
+              answer: 'Select the Story / Reel preset (1080 × 1920 pixels, 9:16 vertical aspect ratio) in Tindry Image Resizer—it matches TikTok vertical covers as well as Instagram Stories and Reels.'
+            },
+            {
+              question: 'What is the difference between Cover and Contain fit modes?',
+              answer: 'Cover fills the target dimensions completely by cropping excess edges cleanly, while Contain keeps your entire original photo visible inside the frame with matching borders.'
+            },
+            {
+              question: 'Can I enter custom width and height dimensions?',
+              answer: 'Yes. Along with the 8 social media presets, Tindry provides Custom width and height fields for blog banners, profile headers, or store thumbnails.'
+            },
+            {
+              question: 'Does Tindry upload my photos to resize them?',
+              answer: 'No. Image resizing executes completely locally in your browser using HTML5 Canvas, with zero uploads or watermarks.'
+            }
+          ]
+        },
+        {
+          heading: 'Resize Your Next Post in Seconds',
+          level: 'h2',
+          paragraphs: [
+            'Stop letting social networks chop off important parts of your photos. Open Tindry Image Resizer below and export exact dimensions for Instagram, TikTok, Facebook, and YouTube right away.'
+          ]
+        }
+      ]
+    }
+  },
+  {
+    slug: 'how-to-make-a-free-business-card-online-in-2-minutes',
+    title: 'How to Make a Free Business Card Online in 2 Minutes',
+    excerpt: 'Design a clean, print-ready business card with 4 templates, custom photo or logo upload, and instant Image or PDF download in your browser with no sign-up.',
+    date: 'Dec 1, 2026',
+    readTime: '4 min read',
+    author: 'Abdo',
+    authorBio: 'Abdo, founder from Fes, Morocco',
+    metaTitle: 'How to Make a Free Business Card Online in 2 Minutes | Tindry',
+    metaDescription: 'Create a clean business card in 2 minutes free in your browser. Choose from 4 templates, add your photo or logo, and download as PDF or image.',
+    keywords: 'make free business card online, business card maker free, design business card pdf',
+    toolLink: '/business-card-maker',
+    toolLinkText: 'Design Your Business Card →',
+    content: {
+      sections: [
+        {
+          paragraphs: [
+            'Meeting a potential client, visiting a trade fair, or handing out an order package feels far more credible when you share a clean, well-designed business card. Yet many online card makers hook you with templates and then lock high-resolution downloads behind an expensive account or print checkout.',
+            'Tindry\'s Free Business Card Maker lets you design a sharp card in under two minutes right inside your browser—complete with four curated templates, custom logo or portrait upload, and instant downloads as either a print-ready PDF or an image.',
+            'There is no sign-up wall, no watermark, and no waiting for shipping just to get your digital card file.'
+          ]
+        },
+        {
+          heading: 'Why Use Tindry Business Card Maker?',
+          level: 'h2',
+          paragraphs: [
+            'Four ready-made styles remove the guesswork of layout design. Pick Classic for a clean everyday card, Luxury Gold for rich gold accents and framing, Elegant Lines for subtle minimalist borders, or Modern for a bold contemporary accent shape.',
+            'Built around real-world contact habits, the fields let you add your Full Name, Job or Business Title, Phone or WhatsApp number, and Website or Instagram handle, alongside an optional Photo or Company Logo so clients immediately recognize your brand.',
+            'Once your preview looks right, you can download both an Image version for WhatsApp, email signatures, or social sharing and a PDF version you can take directly to any local print shop—all rendered privately in your browser with zero accounts.'
+          ]
+        },
+        {
+          heading: 'How to Make Your Business Card in 3 Simple Steps',
+          level: 'h2',
+          steps: [
+            {
+              title: 'Step 1: Open Business Card Maker and Choose a Template',
+              desc: 'Go to /business-card-maker in your browser and select one of the four templates: Classic, Luxury Gold, Elegant Lines, or Modern.'
+            },
+            {
+              title: 'Step 2: Add Your Details and Logo or Photo',
+              desc: 'Type your name, business title, phone or WhatsApp, and website or Instagram handle, then upload your logo or photo—if your logo sits on a white box, clear it first using /background-remover.html.'
+            },
+            {
+              title: 'Step 3: Download as Image or PDF',
+              desc: 'Check the live card preview for typos, then click Download Card (Image) for digital sharing or Download PDF to send straight to print. Need a matching resume too? Try /cv-builder.'
+            }
+          ]
+        },
+        {
+          heading: 'Helpful Tips for a Clean Business Card',
+          level: 'h2',
+          paragraphs: [
+            'Keep text concise so every detail stays easy to read at pocket size. A business card looks sharpest when it highlights your name, one clear role, your most responsive phone or WhatsApp number, and one primary website or social handle rather than squeezing in five competing links.',
+            'Use a high-resolution, clean logo or headshot. Blurry screenshots look noticeable when printed on cardstock; if your brand emblem only exists as a small graphic, sharpen it first with /image-upscaler, and match card accents cleanly using exact hex codes sampled via /color-palette.',
+            'Always export the PDF download for physical printing and inspect it at 100% zoom before visiting a print shop so margins, contact numbers, and spelling are spotless. Save the Image copy right on your phone favorites folder so you can text or WhatsApp your digital card even when you run out of paper copies.'
+          ]
+        },
+        {
+          heading: 'Frequently Asked Questions',
+          level: 'h2',
+          faqs: [
+            {
+              question: 'Is the Tindry Business Card Maker completely free?',
+              answer: 'Yes. All four templates, photo or logo uploads, and both Image and PDF downloads are 100% free with no watermarks and no account required.'
+            },
+            {
+              question: 'Can I print the downloaded PDF at a local print shop?',
+              answer: 'Yes. Click Download PDF to save a crisp PDF file you can send straight to any local print shop or home printer.'
+            },
+            {
+              question: 'Can I add my own company logo or portrait photo?',
+              answer: 'Yes. Use the Upload Photo / Logo button to place your brand mark or headshot directly onto the card, and remove or swap it anytime.'
+            },
+            {
+              question: 'Does Tindry store my personal phone number or logo?',
+              answer: 'No. Your business card is composed locally in your browser so your contact details and logos stay private on your device.'
+            }
+          ]
+        },
+        {
+          heading: 'Create Your Business Card in 2 Minutes',
+          level: 'h2',
+          paragraphs: [
+            'Give clients a polished first impression without design fees or subscription walls. Open Tindry Business Card Maker below and download your finished card today.'
           ]
         }
       ]

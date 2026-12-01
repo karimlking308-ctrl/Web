@@ -279,6 +279,96 @@ export const SEO_CONFIGS: Record<string, PageSeoConfig> = {
     noindex: false,
     schemaType: 'Article',
   },
+  'blog/how-to-build-a-professional-cv-for-free-in-5-minutes': {
+    title: 'How to Build a Professional CV for Free in 5 Minutes | Tindry',
+    description:
+      'Build a job-ready CV in 5 minutes for free in your browser. Pick from 6 templates, add a photo or QR code, and download PDF or PNG with no sign-up.',
+    canonicalPath: '/blog/how-to-build-a-professional-cv-for-free-in-5-minutes',
+    h1: 'How to Build a Professional CV for Free in 5 Minutes',
+    noindex: false,
+    schemaType: 'Article',
+  },
+  'blog/how-to-split-pdf-pages-for-free-without-uploading': {
+    title: 'How to Split PDF Pages for Free Without Uploading | Tindry',
+    description:
+      'Extract specific pages or page ranges from any PDF for free directly in your browser. Zero file uploads, no watermarks, and no sign-up required.',
+    canonicalPath: '/blog/how-to-split-pdf-pages-for-free-without-uploading',
+    h1: 'How to Split PDF Pages for Free Without Uploading',
+    noindex: false,
+    schemaType: 'Article',
+  },
+  'blog/how-to-compress-pdf-to-100kb-for-free-online': {
+    title: 'How to Compress PDF to 100KB for Free Online | Tindry',
+    description:
+      'Learn how to shrink heavy PDFs toward strict 100KB portal limits free in your browser using Low, Medium, and High compression with zero uploads.',
+    canonicalPath: '/blog/how-to-compress-pdf-to-100kb-for-free-online',
+    h1: 'How to Compress PDF to 100KB for Free Online',
+    noindex: false,
+    schemaType: 'Article',
+  },
+  'blog/how-to-convert-pdf-to-word-without-losing-formatting': {
+    title: 'How to Convert PDF to Word Without Losing Formatting | Tindry',
+    description:
+      'Convert PDF documents into editable Word (.docx) files privately in your browser, with practical tips for keeping text structure clean and readable.',
+    canonicalPath: '/blog/how-to-convert-pdf-to-word-without-losing-formatting',
+    h1: 'How to Convert PDF to Word Without Losing Formatting',
+    noindex: false,
+    schemaType: 'Article',
+  },
+  'blog/how-to-convert-webm-to-mp4-for-free-online': {
+    title: 'How to Convert WebM to MP4 for Free Online | Tindry',
+    description:
+      'Turn browser WebM recordings into universally playable H.264 MP4 videos free in your browser. No uploads, no watermarks, and no sign-up.',
+    canonicalPath: '/blog/how-to-convert-webm-to-mp4-for-free-online',
+    h1: 'How to Convert WebM to MP4 for Free Online',
+    noindex: false,
+    schemaType: 'Article',
+  },
+  'blog/how-to-convert-pdf-to-jpg-in-high-quality': {
+    title: 'How to Convert PDF to JPG in High Quality | Tindry',
+    description:
+      'Turn PDF pages into crisp, high-resolution JPG images or a single ZIP archive offline in your browser with custom quality and scale settings.',
+    canonicalPath: '/blog/how-to-convert-pdf-to-jpg-in-high-quality',
+    h1: 'How to Convert PDF to JPG in High Quality',
+    noindex: false,
+    schemaType: 'Article',
+  },
+  'blog/how-to-convert-png-to-jpg-in-one-click': {
+    title: 'How to Convert PNG to JPG in One Click | Tindry',
+    description:
+      'Convert large PNG screenshots and graphics into lightweight JPG photos in your browser. Pick white, black, or gray background fill with zero uploads.',
+    canonicalPath: '/blog/how-to-convert-png-to-jpg-in-one-click',
+    h1: 'How to Convert PNG to JPG in One Click',
+    noindex: false,
+    schemaType: 'Article',
+  },
+  'blog/how-to-convert-webp-to-jpg-for-free': {
+    title: 'How to Convert WEBP to JPG for Free | Tindry',
+    description:
+      'Convert downloaded WEBP images into universal JPG or lossless PNG files free in seconds inside your browser. Works on desktop and iPhone.',
+    canonicalPath: '/blog/how-to-convert-webp-to-jpg-for-free',
+    h1: 'How to Convert WEBP to JPG for Free',
+    noindex: false,
+    schemaType: 'Article',
+  },
+  'blog/how-to-resize-images-for-instagram-tiktok-facebook': {
+    title: 'How to Resize Images for Instagram, TikTok & Facebook | Tindry',
+    description:
+      'Resize photos to exact dimensions for Instagram posts, TikTok Reels, Stories, Facebook, and YouTube offline in your browser with smart crop and fit modes.',
+    canonicalPath: '/blog/how-to-resize-images-for-instagram-tiktok-facebook',
+    h1: 'How to Resize Images for Instagram, TikTok & Facebook',
+    noindex: false,
+    schemaType: 'Article',
+  },
+  'blog/how-to-make-a-free-business-card-online-in-2-minutes': {
+    title: 'How to Make a Free Business Card Online in 2 Minutes | Tindry',
+    description:
+      'Create a clean business card in 2 minutes free in your browser. Choose from 4 templates, add your photo or logo, and download as PDF or image.',
+    canonicalPath: '/blog/how-to-make-a-free-business-card-online-in-2-minutes',
+    h1: 'How to Make a Free Business Card Online in 2 Minutes',
+    noindex: false,
+    schemaType: 'Article',
+  },
   admin: {
     title: 'Admin Settings | Tindry',
     description: 'Administrator SEO settings for Tindry.',

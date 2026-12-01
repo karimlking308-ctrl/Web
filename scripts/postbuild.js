@@ -165,6 +165,66 @@ const pageConfigs = {
     canonical: 'https://tindry.com/blog/count-words-and-fix-text-case-offline',
     noindex: false,
   },
+  'blog/how-to-build-a-professional-cv-for-free-in-5-minutes': {
+    title: 'How to Build a Professional CV for Free in 5 Minutes | Tindry',
+    description: 'Build a job-ready CV in 5 minutes for free in your browser. Pick from 6 templates, add a photo or QR code, and download PDF or PNG with no sign-up.',
+    canonical: 'https://tindry.com/blog/how-to-build-a-professional-cv-for-free-in-5-minutes',
+    noindex: false,
+  },
+  'blog/how-to-split-pdf-pages-for-free-without-uploading': {
+    title: 'How to Split PDF Pages for Free Without Uploading | Tindry',
+    description: 'Extract specific pages or page ranges from any PDF for free directly in your browser. Zero file uploads, no watermarks, and no sign-up required.',
+    canonical: 'https://tindry.com/blog/how-to-split-pdf-pages-for-free-without-uploading',
+    noindex: false,
+  },
+  'blog/how-to-compress-pdf-to-100kb-for-free-online': {
+    title: 'How to Compress PDF to 100KB for Free Online | Tindry',
+    description: 'Learn how to shrink heavy PDFs toward strict 100KB portal limits free in your browser using Low, Medium, and High compression with zero uploads.',
+    canonical: 'https://tindry.com/blog/how-to-compress-pdf-to-100kb-for-free-online',
+    noindex: false,
+  },
+  'blog/how-to-convert-pdf-to-word-without-losing-formatting': {
+    title: 'How to Convert PDF to Word Without Losing Formatting | Tindry',
+    description: 'Convert PDF documents into editable Word (.docx) files privately in your browser, with practical tips for keeping text structure clean and readable.',
+    canonical: 'https://tindry.com/blog/how-to-convert-pdf-to-word-without-losing-formatting',
+    noindex: false,
+  },
+  'blog/how-to-convert-webm-to-mp4-for-free-online': {
+    title: 'How to Convert WebM to MP4 for Free Online | Tindry',
+    description: 'Turn browser WebM recordings into universally playable H.264 MP4 videos free in your browser. No uploads, no watermarks, and no sign-up.',
+    canonical: 'https://tindry.com/blog/how-to-convert-webm-to-mp4-for-free-online',
+    noindex: false,
+  },
+  'blog/how-to-convert-pdf-to-jpg-in-high-quality': {
+    title: 'How to Convert PDF to JPG in High Quality | Tindry',
+    description: 'Turn PDF pages into crisp, high-resolution JPG images or a single ZIP archive offline in your browser with custom quality and scale settings.',
+    canonical: 'https://tindry.com/blog/how-to-convert-pdf-to-jpg-in-high-quality',
+    noindex: false,
+  },
+  'blog/how-to-convert-png-to-jpg-in-one-click': {
+    title: 'How to Convert PNG to JPG in One Click | Tindry',
+    description: 'Convert large PNG screenshots and graphics into lightweight JPG photos in your browser. Pick white, black, or gray background fill with zero uploads.',
+    canonical: 'https://tindry.com/blog/how-to-convert-png-to-jpg-in-one-click',
+    noindex: false,
+  },
+  'blog/how-to-convert-webp-to-jpg-for-free': {
+    title: 'How to Convert WEBP to JPG for Free | Tindry',
+    description: 'Convert downloaded WEBP images into universal JPG or lossless PNG files free in seconds inside your browser. Works on desktop and iPhone.',
+    canonical: 'https://tindry.com/blog/how-to-convert-webp-to-jpg-for-free',
+    noindex: false,
+  },
+  'blog/how-to-resize-images-for-instagram-tiktok-facebook': {
+    title: 'How to Resize Images for Instagram, TikTok & Facebook | Tindry',
+    description: 'Resize photos to exact dimensions for Instagram posts, TikTok Reels, Stories, Facebook, and YouTube offline in your browser with smart crop and fit modes.',
+    canonical: 'https://tindry.com/blog/how-to-resize-images-for-instagram-tiktok-facebook',
+    noindex: false,
+  },
+  'blog/how-to-make-a-free-business-card-online-in-2-minutes': {
+    title: 'How to Make a Free Business Card Online in 2 Minutes | Tindry',
+    description: 'Create a clean business card in 2 minutes free in your browser. Choose from 4 templates, add your photo or logo, and download as PDF or image.',
+    canonical: 'https://tindry.com/blog/how-to-make-a-free-business-card-online-in-2-minutes',
+    noindex: false,
+  },
 };
 
 const standaloneHtmlTools = [
