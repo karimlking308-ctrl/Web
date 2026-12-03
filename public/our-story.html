@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story | About Tindry</title>
+  <meta name="description" content="Discover the story behind Tindry, an independent digital project creating simple, free, and privacy-focused browser tools for everyone.">
+  <link rel="canonical" href="https://tindry.com/our-story">
+  <meta property="og:title" content="The Story Behind Tindry">
+  <meta property="og:description" content="Discover our mission to make digital tools simpler, more accessible, and privacy-focused.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tindry.com/our-story">
+  <meta property="og:image" content="https://tindry.com/assets/aistudio/IMG-20261118-WA1490_6f6ac3fc.jpg">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --os-bg: #ffffff;
+      --os-cream: #fffdf8;
+      --os-cream-warm: #fff9e6;
+      --os-ink: #0a0a0a;
+      --os-ink-soft: #262626;
+      --os-muted: #595959;
+      --os-gold: #d4af37;
+      --os-gold-deep: #9c7a16;
+      --os-border: #e7e2d6;
+      --os-gold-border: rgba(212, 175, 55, 0.36);
+      --os-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --os-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body.os-body {
+      background-color: var(--os-bg);
+      color: var(--os-ink);
+      font-family: var(--os-sans);
+      font-size: 16px;
+      line-height: 1.75;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .os-body a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Header */
+    .os-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--os-border);
+    }
+
+    .os-header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .os-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--os-serif);
+      font-size: 1.375rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--os-ink);
+    }
+
+    .os-brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      border: 1.5px solid var(--os-gold);
+      background-color: var(--os-cream-warm);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--os-serif);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--os-ink);
+    }
+
+    .os-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--os-ink-soft);
+    }
+
+    .os-nav a {
+      transition: color 0.2s ease;
+      padding: 4px 0;
+      border-bottom: 1.5px solid transparent;
+    }
+
+    .os-nav a:hover {
+      color: var(--os-gold-deep);
+    }
+
+    .os-nav a.os-nav-active {
+      color: var(--os-ink);
+      font-weight: 600;
+      border-bottom-color: var(--os-gold);
+    }
+
+    /* Container */
+    .os-container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .os-kicker {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--os-gold-deep);
+      margin-bottom: 14px;
+    }
+
+    /* Hero Section */
+    .os-hero {
+      padding: 64px 0 76px;
+      background-color: var(--os-bg);
+      border-bottom: 1px solid var(--os-border);
+    }
+
+    .os-hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .os-hero-title {
+      font-family: var(--os-serif);
+      font-size: clamp(2.35rem, 4.4vw, 3.6rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--os-ink);
+      margin-bottom: 22px;
+    }
+
+    .os-hero-subtitle {
+      font-size: clamp(1.08rem, 1.5vw, 1.24rem);
+      line-height: 1.65;
+      color: var(--os-ink-soft);
+      max-width: 44ch;
+      margin-bottom: 30px;
+    }
+
+    .os-founder-meta {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-top: 22px;
+      border-top: 1px solid var(--os-gold-border);
+    }
+
+    .os-founder-line {
+      width: 28px;
+      height: 1.5px;
+      background-color: var(--os-gold);
+      flex-shrink: 0;
+    }
+
+    .os-founder-role {
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--os-ink);
+    }
+
+    .os-portrait-figure {
+      margin: 0;
+    }
+
+    .os-portrait-frame {
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid var(--os-gold-border);
+      background-color: var(--os-cream);
+      box-shadow: 0 22px 48px -28px rgba(10, 10, 10, 0.22);
+      aspect-ratio: 4 / 3;
+    }
+
+    .os-portrait-img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .os-portrait-caption {
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--os-muted);
+      letter-spacing: 0.02em;
+    }
+
+    /* Editorial Band: Vision */
+    .os-section-cream {
+      background-color: var(--os-cream);
+      border-bottom: 1px solid var(--os-border);
+      padding: 80px 0;
+    }
+
+    .os-section-white {
+      background-color: var(--os-bg);
+      border-bottom: 1px solid var(--os-border);
+      padding: 80px 0;
+    }
+
+    .os-editorial-split {
+      display: grid;
+      grid-template-columns: 0.42fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .os-section-heading {
+      font-family: var(--os-serif);
+      font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+      font-weight: 600;
+      line-height: 1.22;
+      letter-spacing: -0.015em;
+      color: var(--os-ink);
+    }
+
+    .os-prose {
+      max-width: 64ch;
+      font-size: 1.0625rem;
+      line-height: 1.82;
+      color: var(--os-ink-soft);
+    }
+
+    .os-prose p + p {
+      margin-top: 22px;
+    }
+
+    .os-dropcap::first-letter {
+      font-family: var(--os-serif);
+      font-size: 3.35rem;
+      font-weight: 600;
+      line-height: 0.86;
+      float: left;
+      margin-right: 12px;
+      margin-top: 6px;
+      color: var(--os-ink);
+    }
+
+    /* Mission Statement Band */
+    .os-mission-box {
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 48px 24px;
+      border-top: 1px solid var(--os-gold);
+      border-bottom: 1px solid var(--os-gold);
+    }
+
+    .os-mission-lead {
+      font-family: var(--os-serif);
+      font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+      font-weight: 500;
+      line-height: 1.42;
+      color: var(--os-ink);
+      margin: 18px 0 18px;
+    }
+
+    .os-mission-sub {
+      font-size: 1.02rem;
+      line-height: 1.75;
+      color: var(--os-muted);
+      max-width: 54ch;
+      margin: 0 auto;
+    }
+
+    /* Philosophy 3-Column Pillars */
+    .os-pillars-header {
+      margin-bottom: 44px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .os-pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .os-pillar-card {
+      background-color: var(--os-bg);
+      border: 1px solid var(--os-border);
+      border-top: 2px solid var(--os-gold);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .os-pillar-index {
+      font-family: var(--os-serif);
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--os-gold-deep);
+      margin-bottom: 14px;
+    }
+
+    .os-pillar-title {
+      font-size: 0.875rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--os-ink);
+      margin-bottom: 14px;
+    }
+
+    .os-pillar-text {
+      font-size: 0.965rem;
+      line-height: 1.75;
+      color: var(--os-ink-soft);
+    }
+
+    /* Commitment Section */
+    .os-pull-question {
+      margin-top: 28px;
+      padding: 24px 28px;
+      background-color: var(--os-cream-warm);
+      border: 1px solid var(--os-gold-border);
+      font-family: var(--os-serif);
+      font-size: 1.24rem;
+      font-style: italic;
+      line-height: 1.55;
+      color: var(--os-ink);
+    }
+
+    /* Looking Ahead & Signature */
+    .os-ahead-band {
+      background-color: var(--os-cream);
+      padding: 80px 0 88px;
+    }
+
+    .os-ahead-inner {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .os-ahead-inner .os-section-heading {
+      margin-bottom: 24px;
+    }
+
+    .os-signature {
+      margin-top: 40px;
+      padding-top: 28px;
+      border-top: 1px solid var(--os-gold-border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .os-signature-greeting {
+      font-size: 0.95rem;
+      color: var(--os-muted);
+      margin-bottom: 4px;
+    }
+
+    .os-signature-name {
+      font-family: var(--os-serif);
+      font-size: 1.35rem;
+      font-weight: 600;
+      font-style: italic;
+      color: var(--os-ink);
+    }
+
+    .os-cta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 22px;
+      border: 1px solid var(--os-ink);
+      background-color: var(--os-ink);
+      color: #ffffff !important;
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .os-cta-link:hover {
+      background-color: var(--os-gold-deep);
+      border-color: var(--os-gold-deep);
+    }
+
+    /* Footer */
+    .os-footer {
+      margin-top: auto;
+      background-color: var(--os-cream);
+      border-top: 2px solid var(--os-gold);
+      padding: 36px 24px;
+      font-size: 0.8125rem;
+      color: var(--os-ink);
+    }
+
+    .os-footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      text-align: center;
+    }
+
+    .os-footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      font-weight: 600;
+    }
+
+    .os-footer-nav a:hover {
+      color: var(--os-gold-deep);
+    }
+
+    .os-footer-copy {
+      color: var(--os-muted);
+      font-size: 0.78rem;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 920px) {
+      .os-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .os-editorial-split {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .os-pillars-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .os-header-inner {
+        padding: 0 16px;
+        height: 60px;
+      }
+
+      .os-nav {
+        gap: 14px;
+        font-size: 0.8125rem;
+      }
+
+      .os-nav .os-nav-hide-sm {
+        display: none;
+      }
+
+      .os-container {
+        padding: 0 18px;
+      }
+
+      .os-hero {
+        padding: 40px 0 48px;
+      }
+
+      .os-section-cream,
+      .os-section-white,
+      .os-ahead-band {
+        padding: 52px 0;
+      }
+
+      .os-mission-box {
+        padding: 36px 12px;
+      }
+
+      .os-pillar-card {
+        padding: 26px 22px;
+      }
+
+      .os-pull-question {
+        padding: 20px;
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body class="os-body">
+  <header class="os-header">
+    <div class="os-header-inner">
+      <a href="/" class="os-brand" aria-label="Tindry Home">
+        <span class="os-brand-mark" aria-hidden="true">T</span>
+        <span>Tindry</span>
+      </a>
+      <nav class="os-nav" aria-label="Primary navigation">
+        <a href="/">Tools</a>
+        <a href="/blog" class="os-nav-hide-sm">Blog</a>
+        <a href="/about" class="os-nav-hide-sm">About</a>
+        <a href="/our-story" class="os-nav-active" aria-current="page">Our Story</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="os-hero" aria-labelledby="hero-heading">
+      <div class="os-container">
+        <div class="os-hero-grid">
+          <div>
+            <span class="os-kicker">Our Story</span>
+            <h1 id="hero-heading" class="os-hero-title">The Story Behind Tindry</h1>
+            <p class="os-hero-subtitle">
+              Technology should make life easier, without compromising privacy.
+            </p>
+            <div class="os-founder-meta">
+              <span class="os-founder-line" aria-hidden="true"></span>
+              <span class="os-founder-role">Founder of Tindry</span>
+            </div>
+          </div>
+
+          <figure class="os-portrait-figure">
+            <div class="os-portrait-frame">
+              <img
+                src="/assets/aistudio/IMG-20261118-WA1490_6f6ac3fc.jpg"
+                alt="Founder of Tindry standing outside the Tindry glass facade"
+                class="os-portrait-img"
+                width="1600"
+                height="1120"
+                loading="eager"
+                decoding="async"
+              >
+            </div>
+            <figcaption class="os-portrait-caption">
+              <span>Founder of Tindry</span>
+              <span>tindry.com</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder Story Section -->
+    <section class="os-section-cream" aria-labelledby="vision-heading">
+      <div class="os-container">
+        <div class="os-editorial-split">
+          <div>
+            <span class="os-kicker">01 &middot; The Vision</span>
+            <h2 id="vision-heading" class="os-section-heading">A Vision Built on Simplicity</h2>
+          </div>
+
+          <div class="os-prose">
+            <p class="os-dropcap">
+              Hello, I'm the founder of Tindry.
+            </p>
+            <p>
+              I started Tindry with a simple idea: everyone should have access to useful digital tools without unnecessary complexity, expensive subscriptions, or compromising their privacy.
+            </p>
+            <p>
+              What began as an idea grew into an independent digital project focused on making everyday online tasks easier through practical, accessible browser-based tools.
+            </p>
+            <p>
+              My goal is to build something useful for people around the world, one tool at a time.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="os-section-white" aria-labelledby="mission-heading">
+      <div class="os-container">
+        <div class="os-mission-box">
+          <span class="os-kicker">02 &middot; Our Mission</span>
+          <h2 id="mission-heading" class="os-section-heading">Our Mission</h2>
+          <p class="os-mission-lead">
+            To make powerful, simple, and accessible digital tools available to everyone, everywhere.
+          </p>
+          <p class="os-mission-sub">
+            We believe useful technology should be easy to access and straightforward to use.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="os-section-cream" aria-labelledby="philosophy-heading">
+      <div class="os-container">
+        <div class="os-pillars-header">
+          <span class="os-kicker">03 &middot; Our Philosophy</span>
+          <h2 id="philosophy-heading" class="os-section-heading">Principles That Guide Every Tool</h2>
+        </div>
+
+        <div class="os-pillars-grid">
+          <article class="os-pillar-card">
+            <span class="os-pillar-index">01</span>
+            <h3 class="os-pillar-title">PRIVACY FIRST</h3>
+            <p class="os-pillar-text">
+              Your privacy matters. Tindry tools are designed to process files directly in your browser whenever supported, reducing the need to upload personal files to external servers.
+            </p>
+          </article>
+
+          <article class="os-pillar-card">
+            <span class="os-pillar-index">02</span>
+            <h3 class="os-pillar-title">SIMPLICITY</h3>
+            <p class="os-pillar-text">
+              Technology should be simple. We focus on practical tools with straightforward interfaces and clear results.
+            </p>
+          </article>
+
+          <article class="os-pillar-card">
+            <span class="os-pillar-index">03</span>
+            <h3 class="os-pillar-title">ACCESSIBILITY</h3>
+            <p class="os-pillar-text">
+              Useful digital tools should be accessible to everyone. Tindry aims to provide free and practical solutions for everyday digital tasks.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commitment Section -->
+    <section class="os-section-white" aria-labelledby="commitment-heading">
+      <div class="os-container">
+        <div class="os-editorial-split">
+          <div>
+            <span class="os-kicker">04 &middot; Our Standard</span>
+            <h2 id="commitment-heading" class="os-section-heading">Our Commitment</h2>
+          </div>
+
+          <div class="os-prose">
+            <p>
+              We are committed to continuously improving Tindry, maintaining a simple user experience, and developing practical tools that respect users' privacy.
+            </p>
+            <blockquote class="os-pull-question">
+              Every improvement starts with one question: how can we make things easier for our users?
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Looking Ahead & Signature -->
+    <section class="os-ahead-band" aria-labelledby="ahead-heading">
+      <div class="os-container">
+        <div class="os-ahead-inner">
+          <span class="os-kicker">05 &middot; Looking Ahead</span>
+          <h2 id="ahead-heading" class="os-section-heading">Looking Ahead</h2>
+
+          <div class="os-prose">
+            <p>
+              Tindry is an independent project with a global vision.
+            </p>
+            <p>
+              Our journey is just beginning. We believe the future of digital tools should be simpler, more accessible, and more respectful of privacy.
+            </p>
+            <p>
+              Thank you for being part of our journey.
+            </p>
+          </div>
+
+          <div class="os-signature">
+            <div>
+              <p class="os-signature-greeting">With appreciation,</p>
+              <p class="os-signature-name">Founder of Tindry</p>
+            </div>
+            <a href="/" class="os-cta-link">
+              <span>Explore Tindry Tools</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="os-footer">
+    <div class="os-footer-inner">
+      <nav class="os-footer-nav" aria-label="Footer navigation">
+        <a href="/">Tools</a>
+        <a href="/blog">Blog</a>
+        <a href="/about">About</a>
+        <a href="/our-story">Our Story</a>
+        <a href="/faq">FAQ</a>
+        <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+      </nav>
+      <p class="os-footer-copy">&copy; 2020&ndash;2026 Tindry. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -249,6 +249,12 @@ export function App() {
                     About
                   </a>
                   <a
+                    href="/our-story"
+                    className="hover:text-[#D4AF37] transition-colors duration-200"
+                  >
+                    Our Story
+                  </a>
+                  <a
                     href="/faq"
                     onClick={(e) => { e.preventDefault(); navigateTo('faq'); }}
                     className="hover:text-[#D4AF37] transition-colors duration-200"
