@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Sidebar } from './components/Sidebar';
 import { Header } from './components/Header';
 import { SeoManager } from './components/SeoManager';
@@ -85,6 +85,46 @@ function getInitialView(): string {
 export function App() {
   const [currentView, setCurrentView] = useState<string>(getInitialView);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const trustpilotRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = trustpilotRef.current;
+    if (!el) return;
+
+    const initTrustpilot = () => {
+      if (el.querySelector('iframe')) return true;
+      const tp = (window as unknown as {
+        Trustpilot?: { loadFromElement: (element: HTMLElement, force?: boolean) => void };
+      }).Trustpilot;
+      if (tp && typeof tp.loadFromElement === 'function') {
+        tp.loadFromElement(el);
+        return true;
+      }
+      return false;
+    };
+
+    if (initTrustpilot()) return;
+
+    const existingScript = document.querySelector<HTMLScriptElement>(
+      'script[src*="widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js"]'
+    );
+    if (!existingScript) return;
+
+    const onLoad = () => initTrustpilot();
+    existingScript.addEventListener('load', onLoad);
+    const intervalId = window.setInterval(() => {
+      if (initTrustpilot()) {
+        window.clearInterval(intervalId);
+      }
+    }, 300);
+    const timeoutId = window.setTimeout(() => window.clearInterval(intervalId), 8000);
+
+    return () => {
+      existingScript.removeEventListener('load', onLoad);
+      window.clearInterval(intervalId);
+      window.clearTimeout(timeoutId);
+    };
+  }, []);
 
   // Sync browser popstate (back/forward navigation)
   useEffect(() => {
@@ -348,6 +388,41 @@ export function App() {
             <div style={{ display: 'flex', justifyContent: 'center', margin: '0 0 8px 0' }}>
               <a href="https://zearches.com/site/resources-directories/tindry-com-9743c54d2f" rel="nofollow">
                 <img src="https://zearches.com/assets/badges/zearches-listed.svg" alt="Listed on Zearches – Free website directory" width={220} height={60} loading="lazy" decoding="async" referrerPolicy="no-referrer" />
+              </a>
+            </div>
+            <div className="max-w-md w-full mx-auto px-4 my-4 flex flex-col items-center gap-3">
+              {/* TrustBox widget - Review Collector */}
+              <div
+                ref={trustpilotRef}
+                className="trustpilot-widget w-full"
+                data-locale="en-US"
+                data-template-id="56278e9abfbbba0bdcd568bc"
+                data-businessunit-id="6b11a6d1dfcbffc160faf68d"
+                data-style-height="52px"
+                data-style-width="100%"
+              >
+                <a
+                  href="https://www.trustpilot.com/review/tindry.com"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Trustpilot
+                </a>
+              </div>
+              {/* End TrustBox widget */}
+              <a
+                href="https://www.trustpilot.com/review/tindry.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg border border-black bg-white hover:border-[#00B67A] hover:bg-[#00B67A]/[0.06] text-black text-xs sm:text-sm font-semibold tracking-wide transition-colors duration-200"
+              >
+                <svg viewBox="0 0 24 24" className="w-4 h-4 shrink-0" aria-hidden="true">
+                  <path
+                    fill="#00B67A"
+                    d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"
+                  />
+                </svg>
+                <span>Rate Tindry on Trustpilot</span>
               </a>
             </div>
             <div style={{ textAlign: 'center', padding: '15px', fontSize: '13px', color: '#000000' }}>
