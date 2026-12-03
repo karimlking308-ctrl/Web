@@ -339,6 +339,11 @@ export function App() {
                 ⭐ Featured on TechBaseDirectory — Tindry
               </a>
             </div>
+            <div style={{ display: 'flex', justifyContent: 'center', margin: '0 0 8px 0' }}>
+              <a href="https://zearches.com/site/resources-directories/tindry-com-9743c54d2f" rel="nofollow">
+                <img src="https://zearches.com/assets/badges/zearches-listed.svg" alt="Listed on Zearches – Free website directory" width={220} height={60} loading="lazy" decoding="async" referrerPolicy="no-referrer" />
+              </a>
+            </div>
             <div style={{ textAlign: 'center', padding: '15px', fontSize: '13px', color: '#000000' }}>
               © 2020 - {new Date().getFullYear()} Tindry. All rights reserved.
             </div>
